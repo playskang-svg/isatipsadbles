@@ -3,15 +3,16 @@
   "label": "이사팁스 (이사준비백서)",
   "domain": "isatips.adbles.com",
   "repo": "playskang-svg/isatipsadbles",
-  "scannedAt": "2026-12-03T21:15:48.943Z",
+  "scannedAt": "2026-12-04T11:13:18.689Z",
   "pagesCrawled": 200,
   "sitemapUrls": 0,
   "externalChecked": 321,
   "summary": {
     "high": 1,
-    "medium": 1
+    "medium": 1,
+    "low": 1
   },
-  "occurrences": 279,
+  "occurrences": 280,
   "findings": [
     {
       "severity": "high",
@@ -65,6 +66,15 @@
         }
       ],
       "note": "141쪽 278건에 같은 결함이 있다. 페이지마다 고칠 문제가 아니라 공통 컴포넌트·레이아웃 한 곳의 문제다."
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://isatips.adbles.com/articles/suwon-city-moving-guide",
+      "href": "https://www.suwon.go.kr/sw-www/www05/www05-01/www05-01-08.jsp",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
     }
   ],
   "detail": {
@@ -1952,16 +1962,6 @@
       {
         "severity": "medium",
         "kind": "dead-external-link",
-        "page": "https://isatips.adbles.com/articles/suwon-jangan-gu-moving-guide",
-        "href": "https://lpweb.kr/click.php?m=soomgo&a=A100709419&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fsoomgo.com%2Fhire%2F%EB%88%84%EC%88%98-%ED%83%90%EC%A7%80&u_id=suwon-jangan-gu-moving-guide",
-        "status": 404,
-        "refs": 1,
-        "text": "장안구 누수·설비 점검 견적",
-        "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
-      },
-      {
-        "severity": "medium",
-        "kind": "dead-external-link",
         "page": "https://isatips.adbles.com/articles/suwon-gwonseon-gu-moving-guide",
         "href": "https://lpweb.kr/click.php?m=soomgo&a=A100709419&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fsoomgo.com%2Fhire%2F%EC%97%90%EC%96%B4%EC%BB%A8-%EC%84%A4%EC%B9%98-%EC%88%98%EB%A6%AC&u_id=suwon-gwonseon-gu-moving-guide",
         "status": 404,
@@ -2517,6 +2517,16 @@
         "status": 404,
         "refs": 1,
         "text": "매산동 누수·설비 점검 견적",
+        "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+      },
+      {
+        "severity": "medium",
+        "kind": "dead-external-link",
+        "page": "https://isatips.adbles.com/articles/suwon-paldal-godeung-dong-moving",
+        "href": "https://lpweb.kr/click.php?m=soomgo&a=A100709419&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fsoomgo.com%2Fhire%2F%EC%97%90%EC%96%B4%EC%BB%A8-%EC%84%A4%EC%B9%98-%EC%88%98%EB%A6%AC&u_id=suwon-paldal-godeung-dong-moving",
+        "status": 404,
+        "refs": 1,
+        "text": "고등동 에어컨 설치·수리 견적 확인",
         "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
       },
       {
