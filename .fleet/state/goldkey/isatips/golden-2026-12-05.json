@@ -1,36 +1,36 @@
 {
   "site": "isatips",
-  "scoredAt": "2026-12-05T00:36:50.229Z",
+  "scoredAt": "2026-12-05T23:48:54.822Z",
   "rows": [
     {
       "keyword": "세면대수도꼭지교체",
       "from": "방화문",
-      "volume": 1420,
-      "volumePc": 290,
+      "volume": 1410,
+      "volumePc": 280,
       "volumeMobile": 1130,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
       "top": [],
       "bigCount": 0,
-      "targeted": 6,
+      "targeted": 9,
       "ourRank": null,
       "domainCount": 0,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 6건"
+      "why": "겨냥한 글 9건"
     },
     {
       "keyword": "전기온수기설치방법",
       "from": "보일러 교체",
-      "volume": 1380,
-      "volumePc": 210,
-      "volumeMobile": 1170,
+      "volume": 1350,
+      "volumePc": 200,
+      "volumeMobile": 1150,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
       "top": [
         [
-          "roa.co.kr",
+          "myhometerior.kr",
           1
         ],
         [
@@ -38,16 +38,16 @@
           1
         ],
         [
-          "ko.insterne.com",
+          "masterzone.decorexpro.com",
           2
         ],
         [
-          "myhometerior.kr",
+          "ko.insterne.com",
           3
         ],
         [
-          "masterzone.decorexpro.com",
-          5
+          "lawstery.com",
+          4
         ]
       ],
       "bigCount": 0,
@@ -55,15 +55,38 @@
       "ourRank": null,
       "domainCount": 5,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 4건 · 1위 전문사이트(roa.co.kr)",
+      "why": "겨냥한 글 4건 · 1위 전문사이트(myhometerior.kr)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "샤워부스프로파일",
+      "from": "새시",
+      "volume": 1470,
+      "volumePc": 360,
+      "volumeMobile": 1110,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.auction.co.kr",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 14,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 14건 · 1위 전문사이트(www.auction.co.kr)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "SKT인터넷설치",
       "from": "인터넷 교체",
-      "volume": 1390,
-      "volumePc": 300,
-      "volumeMobile": 1090,
+      "volume": 1370,
+      "volumePc": 290,
+      "volumeMobile": 1080,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -73,65 +96,40 @@
           1
         ],
         [
-          "shop.tworld.co.kr",
-          2
-        ],
-        [
           "topspeedmneti.withuslees.com",
-          3
+          2
         ]
       ],
       "bigCount": 0,
-      "targeted": 14,
+      "targeted": 15,
       "ourRank": null,
-      "domainCount": 3,
+      "domainCount": 2,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 14건 · 1위 전문사이트(www.tworld.co.kr)",
+      "why": "겨냥한 글 15건 · 1위 전문사이트(www.tworld.co.kr)",
       "incumbent": "전문사이트"
     },
     {
-      "keyword": "세면대팝업교체",
-      "from": "욕실 시공",
-      "volume": 1500,
-      "volumePc": 270,
-      "volumeMobile": 1230,
-      "adComp": "높음",
-      "adDepth": 10,
-      "hasWebBlock": true,
-      "top": [],
-      "bigCount": 0,
-      "targeted": 13,
-      "ourRank": null,
-      "domainCount": 0,
-      "grade": "경쟁있음",
-      "why": "겨냥한 글 13건"
-    },
-    {
-      "keyword": "도어락교체비용",
-      "from": "누수",
-      "volume": 1370,
-      "volumePc": 160,
-      "volumeMobile": 1210,
+      "keyword": "에어컨청소업체",
+      "from": "이전설치",
+      "volume": 1480,
+      "volumePc": 390,
+      "volumeMobile": 1090,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
       "top": [
         [
-          "www.lawtalk.co.kr",
+          "soomgo.com",
           1
-        ],
-        [
-          "www.multi-professional.com",
-          2
         ]
       ],
-      "bigCount": 0,
-      "targeted": 17,
+      "bigCount": 1,
+      "targeted": 5,
       "ourRank": null,
-      "domainCount": 2,
+      "domainCount": 1,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 17건 · 1위 전문사이트(www.lawtalk.co.kr)",
-      "incumbent": "전문사이트"
+      "why": "겨냥한 글 5건 · 1위 대형플랫폼(soomgo.com)",
+      "incumbent": "대형플랫폼"
     },
     {
       "keyword": "확정일자받는법",
@@ -148,79 +146,113 @@
           1
         ],
         [
+          "gris.gg.go.kr",
+          1
+        ],
+        [
           "www.iros.go.kr",
           2
         ],
         [
           "www.mylawstory.com",
           2
-        ],
-        [
-          "gris.gg.go.kr",
-          5
         ]
       ],
       "bigCount": 1,
-      "targeted": 12,
+      "targeted": 11,
       "ourRank": null,
       "domainCount": 4,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 12건 · 1위 백과(ko.wikipedia.org)",
+      "why": "겨냥한 글 11건 · 1위 백과(ko.wikipedia.org)",
       "incumbent": "백과"
     },
     {
-      "keyword": "현관센서등교체",
-      "from": "조명 교체",
+      "keyword": "도어락교체비용",
+      "from": "누수",
       "volume": 1330,
-      "volumePc": 210,
-      "volumeMobile": 1120,
+      "volumePc": 140,
+      "volumeMobile": 1190,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
       "top": [
         [
-          "guideblogger.co.kr",
+          "www.lawtalk.co.kr",
           1
+        ],
+        [
+          "www.multi-professional.com",
+          2
         ]
       ],
       "bigCount": 0,
-      "targeted": 19,
+      "targeted": 18,
       "ourRank": null,
-      "domainCount": 1,
+      "domainCount": 2,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 19건 · 1위 전문사이트(guideblogger.co.kr)",
+      "why": "겨냥한 글 18건 · 1위 전문사이트(www.lawtalk.co.kr)",
       "incumbent": "전문사이트"
     },
     {
-      "keyword": "커튼레일설치",
-      "from": "이삿 블라인드",
+      "keyword": "KCC실리콘",
+      "from": "세면대",
       "volume": 1480,
-      "volumePc": 220,
-      "volumeMobile": 1260,
+      "volumePc": 980,
+      "volumeMobile": 500,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
-      "top": [],
-      "bigCount": 0,
-      "targeted": 3,
+      "top": [
+        [
+          "www.kccsilicone.com",
+          1
+        ],
+        [
+          "namu.wiki",
+          1
+        ],
+        [
+          "www.catch.co.kr",
+          1
+        ],
+        [
+          "www.incruit.com",
+          2
+        ],
+        [
+          "www.kccglass.co.kr",
+          2
+        ],
+        [
+          "jasoseol.com",
+          2
+        ],
+        [
+          "www.seindgroup.com",
+          3
+        ]
+      ],
+      "bigCount": 1,
+      "targeted": 21,
       "ourRank": null,
-      "domainCount": 0,
+      "domainCount": 7,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 3건"
+      "why": "겨냥한 글 21건 · 1위 전문사이트(www.kccsilicone.com)",
+      "incumbent": "전문사이트"
     },
     {
       "keyword": "누수공사비용",
       "from": "누수",
       "volume": 1460,
-      "volumePc": 240,
-      "volumeMobile": 1220,
+      "volumePc": 230,
+      "volumeMobile": 1230,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
       "top": [
         [
           "www.okpick.online",
-          2
+          6
         ]
       ],
       "bigCount": 0,
@@ -232,11 +264,28 @@
       "incumbent": "전문사이트"
     },
     {
+      "keyword": "목문용도어락",
+      "from": "누수",
+      "volume": 1420,
+      "volumePc": 220,
+      "volumeMobile": 1200,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 4,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 4건"
+    },
+    {
       "keyword": "욕실타일시공",
       "from": "새시",
-      "volume": 1380,
-      "volumePc": 170,
-      "volumeMobile": 1210,
+      "volume": 1360,
+      "volumePc": 160,
+      "volumeMobile": 1200,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -247,19 +296,19 @@
         ]
       ],
       "bigCount": 0,
-      "targeted": 11,
+      "targeted": 10,
       "ourRank": null,
       "domainCount": 1,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 11건 · 1위 전문사이트(www.gseek.kr)",
+      "why": "겨냥한 글 10건 · 1위 전문사이트(www.gseek.kr)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "폴딩도어가격",
       "from": "전입신고",
-      "volume": 1360,
-      "volumePc": 270,
-      "volumeMobile": 1090,
+      "volume": 1340,
+      "volumePc": 260,
+      "volumeMobile": 1080,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -277,63 +326,36 @@
           2
         ],
         [
-          "jutaekpoldingdosigong.ykwindow.com",
+          "www.jsfoldingdoor.com",
           2
         ],
         [
-          "www.xn--hq1bl0ab77a3nn.com",
-          3
+          "www.xn--o01b41uy7ophc.kr",
+          2
+        ],
+        [
+          "jutaekpoldingdosigong.ykwindow.com",
+          4
+        ],
+        [
+          "jdfolding.co.kr",
+          5
         ]
       ],
       "bigCount": 0,
       "targeted": 4,
       "ourRank": null,
-      "domainCount": 5,
+      "domainCount": 7,
       "grade": "경쟁있음",
       "why": "겨냥한 글 4건 · 1위 전문사이트(www.ezfolding.co.kr)",
       "incumbent": "전문사이트"
     },
     {
-      "keyword": "집수리교육",
-      "from": "새시",
-      "volume": 1470,
-      "volumePc": 730,
-      "volumeMobile": 740,
-      "adComp": "높음",
-      "adDepth": 10,
-      "hasWebBlock": true,
-      "top": [
-        [
-          "www.jjunsnet.com",
-          1
-        ],
-        [
-          "sll.seoul.go.kr",
-          2
-        ],
-        [
-          "www.koreaihe.com",
-          3
-        ],
-        [
-          "jibsuri.seoul.go.kr",
-          4
-        ]
-      ],
-      "bigCount": 0,
-      "targeted": 20,
-      "ourRank": null,
-      "domainCount": 4,
-      "grade": "경쟁있음",
-      "why": "겨냥한 글 20건 · 1위 전문사이트(www.jjunsnet.com)",
-      "incumbent": "전문사이트"
-    },
-    {
       "keyword": "문다소중문",
       "from": "전입신고",
-      "volume": 1460,
+      "volume": 1490,
       "volumePc": 240,
-      "volumeMobile": 1220,
+      "volumeMobile": 1250,
       "adComp": "중간",
       "adDepth": 6,
       "hasWebBlock": true,
@@ -345,12 +367,16 @@
         [
           "www.moondaso.com",
           2
+        ],
+        [
+          "store.ohou.se",
+          2
         ]
       ],
       "bigCount": 0,
       "targeted": 11,
       "ourRank": null,
-      "domainCount": 2,
+      "domainCount": 3,
       "grade": "경쟁있음",
       "why": "겨냥한 글 11건 · 1위 전문사이트(moondasomall.com)",
       "incumbent": "전문사이트"
@@ -358,9 +384,9 @@
     {
       "keyword": "실리콘종류",
       "from": "세면대",
-      "volume": 1450,
-      "volumePc": 330,
-      "volumeMobile": 1120,
+      "volume": 1430,
+      "volumePc": 320,
+      "volumeMobile": 1110,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -371,95 +397,94 @@
         ]
       ],
       "bigCount": 0,
-      "targeted": 20,
+      "targeted": 10,
       "ourRank": null,
       "domainCount": 1,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 20건 · 1위 전문사이트(sunhome.pe.kr)",
+      "why": "겨냥한 글 10건 · 1위 전문사이트(sunhome.pe.kr)",
       "incumbent": "전문사이트"
     },
     {
-      "keyword": "마루보수제",
-      "from": "입주 마루",
-      "volume": 1380,
-      "volumePc": 210,
-      "volumeMobile": 1170,
+      "keyword": "집수리교육",
+      "from": "새시",
+      "volume": 1420,
+      "volumePc": 690,
+      "volumeMobile": 730,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.jjunsnet.com",
+          1
+        ],
+        [
+          "www.koreaihe.com",
+          2
+        ],
+        [
+          "www.suzip.or.kr",
+          3
+        ],
+        [
+          "jibsuri.seoul.go.kr",
+          4
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 27,
+      "ourRank": null,
+      "domainCount": 4,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 27건 · 1위 전문사이트(www.jjunsnet.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "자동문센서",
+      "from": "ABS도어",
+      "volume": 1390,
+      "volumePc": 450,
+      "volumeMobile": 940,
+      "adComp": "높음",
+      "adDepth": 8,
+      "hasWebBlock": true,
+      "top": [
+        [
+          "www.optexkorea.com",
+          1
+        ]
+      ],
+      "bigCount": 0,
+      "targeted": 17,
+      "ourRank": null,
+      "domainCount": 1,
+      "grade": "경쟁있음",
+      "why": "겨냥한 글 17건 · 1위 전문사이트(www.optexkorea.com)",
+      "incumbent": "전문사이트"
+    },
+    {
+      "keyword": "변성실리콘",
+      "from": "세면대",
+      "volume": 1370,
+      "volumePc": 410,
+      "volumeMobile": 960,
       "adComp": "중간",
       "adDepth": 8,
       "hasWebBlock": true,
       "top": [],
       "bigCount": 0,
-      "targeted": 8,
+      "targeted": 19,
       "ourRank": null,
       "domainCount": 0,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 8건"
-    },
-    {
-      "keyword": "자물쇠경첩",
-      "from": "ABS도어",
-      "volume": 1360,
-      "volumePc": 460,
-      "volumeMobile": 900,
-      "adComp": "중간",
-      "adDepth": 8,
-      "hasWebBlock": true,
-      "top": [
-        [
-          "www.freeks.kr",
-          1
-        ],
-        [
-          "withlock.co.kr",
-          1
-        ],
-        [
-          "donamhardware.cafe24.com",
-          1
-        ],
-        [
-          "the45mall.com",
-          2
-        ],
-        [
-          "www.coupang.com",
-          2
-        ],
-        [
-          "item.gmarket.co.kr",
-          2
-        ],
-        [
-          "domeme.domeggook.com",
-          3
-        ],
-        [
-          "domemedb.domeggook.com",
-          3
-        ],
-        [
-          "auroomstore.com",
-          3
-        ],
-        [
-          "wjchulmool.com",
-          4
-        ]
-      ],
-      "bigCount": 2,
-      "targeted": 13,
-      "ourRank": null,
-      "domainCount": 12,
-      "grade": "경쟁있음",
-      "why": "겨냥한 글 13건 · 1위 전문사이트(www.freeks.kr)",
-      "incumbent": "전문사이트"
+      "why": "겨냥한 글 19건"
     },
     {
       "keyword": "소방설비",
       "from": "방화문",
-      "volume": 1470,
-      "volumePc": 530,
-      "volumeMobile": 940,
+      "volume": 1440,
+      "volumePc": 510,
+      "volumeMobile": 930,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
@@ -469,54 +494,54 @@
           1
         ],
         [
-          "www.baratalk.com",
-          1
-        ],
-        [
           "ko.wikipedia.org",
           2
         ],
         [
           "kprc.or.kr",
           3
+        ],
+        [
+          "www.baratalk.com",
+          3
         ]
       ],
       "bigCount": 2,
-      "targeted": 25,
+      "targeted": 27,
       "ourRank": null,
       "domainCount": 4,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 25건 · 1위 백과(namu.wiki)",
+      "why": "겨냥한 글 27건 · 1위 백과(namu.wiki)",
       "incumbent": "백과"
     },
     {
       "keyword": "이사준비",
       "from": "문틀",
-      "volume": 1410,
-      "volumePc": 440,
-      "volumeMobile": 970,
+      "volume": 1380,
+      "volumePc": 430,
+      "volumeMobile": 950,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": true,
       "top": [
         [
           "isatool.kr",
-          2
+          3
         ]
       ],
       "bigCount": 0,
-      "targeted": 22,
+      "targeted": 25,
       "ourRank": null,
       "domainCount": 1,
       "grade": "경쟁있음",
-      "why": "겨냥한 글 22건 · 1위 전문사이트(isatool.kr)",
+      "why": "겨냥한 글 25건 · 1위 전문사이트(isatool.kr)",
       "incumbent": "전문사이트"
     },
     {
       "keyword": "중문셀프시공",
       "from": "전입신고",
-      "volume": 1370,
-      "volumePc": 270,
+      "volume": 1360,
+      "volumePc": 260,
       "volumeMobile": 1100,
       "adComp": "높음",
       "adDepth": 10,
@@ -538,8 +563,8 @@
     {
       "keyword": "씽크대선반",
       "from": "이사 싱크대",
-      "volume": 1420,
-      "volumePc": 230,
+      "volume": 1410,
+      "volumePc": 220,
       "volumeMobile": 1190,
       "adComp": "중간",
       "adDepth": 8,
@@ -559,34 +584,11 @@
       "incumbent": "쇼핑"
     },
     {
-      "keyword": "변성실리콘",
-      "from": "세면대",
-      "volume": 1380,
-      "volumePc": 420,
-      "volumeMobile": 960,
-      "adComp": "중간",
-      "adDepth": 8,
-      "hasWebBlock": true,
-      "top": [
-        [
-          "deal.11st.co.kr",
-          1
-        ]
-      ],
-      "bigCount": 1,
-      "targeted": 19,
-      "ourRank": null,
-      "domainCount": 1,
-      "grade": "의도불일치",
-      "why": "1위 쇼핑(deal.11st.co.kr) — 상품을 사려는 질의다. 정보 글로 1위를 해도 전환되지 않는다.",
-      "incumbent": "쇼핑"
-    },
-    {
       "keyword": "변기부속",
       "from": "세면대",
-      "volume": 1370,
-      "volumePc": 290,
-      "volumeMobile": 1080,
+      "volume": 1350,
+      "volumePc": 280,
+      "volumeMobile": 1070,
       "adComp": "중간",
       "adDepth": 8,
       "hasWebBlock": true,
@@ -601,7 +603,7 @@
         ]
       ],
       "bigCount": 1,
-      "targeted": 23,
+      "targeted": 25,
       "ourRank": null,
       "domainCount": 2,
       "grade": "의도불일치",
@@ -611,28 +613,11 @@
     {
       "keyword": "현관문도어락교체",
       "from": "누수",
-      "volume": 1380,
+      "volume": 1390,
       "volumePc": 110,
-      "volumeMobile": 1270,
+      "volumeMobile": 1280,
       "adComp": "높음",
       "adDepth": 10,
-      "hasWebBlock": false,
-      "top": [],
-      "bigCount": 0,
-      "targeted": 7,
-      "ourRank": null,
-      "domainCount": 0,
-      "grade": "진입불가",
-      "why": "웹사이트 블록 없음(블로그·카페 위주)"
-    },
-    {
-      "keyword": "마루바닥찍힘보수",
-      "from": "입주 마루",
-      "volume": 1330,
-      "volumePc": 140,
-      "volumeMobile": 1190,
-      "adComp": "높음",
-      "adDepth": 8,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
@@ -648,12 +633,29 @@
       "volume": 1420,
       "volumePc": 250,
       "volumeMobile": 1170,
-      "adComp": "중간",
-      "adDepth": 8,
+      "adComp": "높음",
+      "adDepth": 9,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
       "targeted": 0,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "여의도입주청소",
+      "from": "이사짐",
+      "volume": 1410,
+      "volumePc": 20,
+      "volumeMobile": 1390,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 7,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
@@ -670,24 +672,7 @@
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
-      "targeted": 0,
-      "ourRank": null,
-      "domainCount": 0,
-      "grade": "진입불가",
-      "why": "웹사이트 블록 없음(블로그·카페 위주)"
-    },
-    {
-      "keyword": "여의도입주청소",
-      "from": "이사짐",
-      "volume": 1400,
-      "volumePc": 20,
-      "volumeMobile": 1380,
-      "adComp": "높음",
-      "adDepth": 10,
-      "hasWebBlock": false,
-      "top": [],
-      "bigCount": 0,
-      "targeted": 8,
+      "targeted": 5,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
@@ -696,9 +681,9 @@
     {
       "keyword": "에어컨철거비용",
       "from": "싱크대 교체",
-      "volume": 1360,
-      "volumePc": 220,
-      "volumeMobile": 1140,
+      "volume": 1340,
+      "volumePc": 210,
+      "volumeMobile": 1130,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
@@ -711,17 +696,51 @@
       "why": "웹사이트 블록 없음(블로그·카페 위주)"
     },
     {
-      "keyword": "목문용도어락",
-      "from": "누수",
-      "volume": 1470,
-      "volumePc": 230,
-      "volumeMobile": 1240,
+      "keyword": "긴다리세면대",
+      "from": "세면대",
+      "volume": 1500,
+      "volumePc": 400,
+      "volumeMobile": 1100,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 19,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "커튼레일설치",
+      "from": "이삿 블라인드",
+      "volume": 1480,
+      "volumePc": 210,
+      "volumeMobile": 1270,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
-      "targeted": 4,
+      "targeted": 2,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "실내보관이사",
+      "from": "방화문",
+      "volume": 1470,
+      "volumePc": 1000,
+      "volumeMobile": 470,
+      "adComp": "높음",
+      "adDepth": 10,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 10,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
@@ -730,15 +749,32 @@
     {
       "keyword": "샷시교체비용",
       "from": "새시",
-      "volume": 1400,
-      "volumePc": 270,
-      "volumeMobile": 1130,
+      "volume": 1380,
+      "volumePc": 260,
+      "volumeMobile": 1120,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
-      "targeted": 22,
+      "targeted": 23,
+      "ourRank": null,
+      "domainCount": 0,
+      "grade": "진입불가",
+      "why": "웹사이트 블록 없음(블로그·카페 위주)"
+    },
+    {
+      "keyword": "욕실줄눈셀프",
+      "from": "전입신고",
+      "volume": 1360,
+      "volumePc": 190,
+      "volumeMobile": 1170,
+      "adComp": "중간",
+      "adDepth": 8,
+      "hasWebBlock": false,
+      "top": [],
+      "bigCount": 0,
+      "targeted": 1,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
@@ -747,9 +783,9 @@
     {
       "keyword": "현관중문가격",
       "from": "전입신고",
-      "volume": 1370,
+      "volume": 1360,
       "volumePc": 180,
-      "volumeMobile": 1190,
+      "volumeMobile": 1180,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
@@ -762,28 +798,11 @@
       "why": "웹사이트 블록 없음(블로그·카페 위주)"
     },
     {
-      "keyword": "욕실줄눈셀프",
-      "from": "전입신고",
-      "volume": 1350,
-      "volumePc": 190,
-      "volumeMobile": 1160,
-      "adComp": "중간",
-      "adDepth": 8,
-      "hasWebBlock": false,
-      "top": [],
-      "bigCount": 0,
-      "targeted": 6,
-      "ourRank": null,
-      "domainCount": 0,
-      "grade": "진입불가",
-      "why": "웹사이트 블록 없음(블로그·카페 위주)"
-    },
-    {
       "keyword": "이사비용견적",
       "from": "세면대",
-      "volume": 1340,
+      "volume": 1350,
       "volumePc": 280,
-      "volumeMobile": 1060,
+      "volumeMobile": 1070,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
@@ -806,7 +825,7 @@
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
-      "targeted": 14,
+      "targeted": 12,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
@@ -815,28 +834,11 @@
     {
       "keyword": "현관방화문",
       "from": "ABS도어",
-      "volume": 1470,
-      "volumePc": 420,
-      "volumeMobile": 1050,
+      "volume": 1450,
+      "volumePc": 410,
+      "volumeMobile": 1040,
       "adComp": "높음",
       "adDepth": 10,
-      "hasWebBlock": false,
-      "top": [],
-      "bigCount": 0,
-      "targeted": 9,
-      "ourRank": null,
-      "domainCount": 0,
-      "grade": "진입불가",
-      "why": "웹사이트 블록 없음(블로그·카페 위주)"
-    },
-    {
-      "keyword": "자동문센서",
-      "from": "ABS도어",
-      "volume": 1430,
-      "volumePc": 470,
-      "volumeMobile": 960,
-      "adComp": "높음",
-      "adDepth": 8,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
@@ -849,8 +851,8 @@
     {
       "keyword": "현관문단열",
       "from": "처진문",
-      "volume": 1420,
-      "volumePc": 320,
+      "volume": 1410,
+      "volumePc": 310,
       "volumeMobile": 1100,
       "adComp": "높음",
       "adDepth": 8,
@@ -864,17 +866,17 @@
       "why": "웹사이트 블록 없음(블로그·카페 위주)"
     },
     {
-      "keyword": "원룸보일러",
-      "from": "이사 보일러",
-      "volume": 1330,
-      "volumePc": 500,
-      "volumeMobile": 830,
+      "keyword": "마루보수제",
+      "from": "입주 마루",
+      "volume": 1390,
+      "volumePc": 210,
+      "volumeMobile": 1180,
       "adComp": "중간",
       "adDepth": 8,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
-      "targeted": 16,
+      "targeted": 6,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
@@ -883,15 +885,15 @@
     {
       "keyword": "욕실줄눈",
       "from": "전입신고",
-      "volume": 1360,
+      "volume": 1350,
       "volumePc": 240,
-      "volumeMobile": 1120,
+      "volumeMobile": 1110,
       "adComp": "높음",
       "adDepth": 8,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
-      "targeted": 8,
+      "targeted": 20,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
@@ -900,15 +902,15 @@
     {
       "keyword": "유리문",
       "from": "ABS도어",
-      "volume": 1410,
-      "volumePc": 380,
-      "volumeMobile": 1030,
+      "volume": 1380,
+      "volumePc": 370,
+      "volumeMobile": 1010,
       "adComp": "높음",
       "adDepth": 10,
       "hasWebBlock": false,
       "top": [],
       "bigCount": 0,
-      "targeted": 47,
+      "targeted": 44,
       "ourRank": null,
       "domainCount": 0,
       "grade": "진입불가",
