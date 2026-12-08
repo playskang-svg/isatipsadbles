@@ -1,7 +1,7 @@
 {
   "site": "isatips",
   "domain": "isatips.adbles.com",
-  "checkedAt": "2026-12-05T23:45:55.204Z",
+  "checkedAt": "2026-12-08T05:57:41.770Z",
   "engine": "naver",
   "results": [
     {
@@ -58,7 +58,7 @@
     },
     {
       "keyword": "천안 성환읍 이사",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안 병천면 이사",
@@ -74,7 +74,7 @@
     },
     {
       "keyword": "천안 이사업체",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "무타공 벽걸이TV 설치",
@@ -82,7 +82,7 @@
     },
     {
       "keyword": "손없는날 이사 뜻",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "이사박스 수량 계산",
