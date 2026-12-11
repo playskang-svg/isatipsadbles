@@ -48,6 +48,7 @@ export function Header() {
               </div>
             ))}
             <Link href="/about" onClick={closeMobileMenu}>사이트 소개<span aria-hidden="true">→</span></Link>
+            <Link href="/partnership" onClick={closeMobileMenu}>제휴·광고 문의<span aria-hidden="true">→</span></Link>
           </nav>
         </details>
         <a href={consultationUrl} className="header-cta" target="_blank" rel="sponsored noopener noreferrer">빠른견적 <span aria-hidden="true">↗</span></a>

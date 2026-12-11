@@ -53,6 +53,18 @@ export type Article = {
   treeAtBottom?: boolean;
   /** 함께 볼 글 우선순위 */
   relatedSlugs?: string[];
+  /** AEO: 첫 화면 '핵심 답변'. 검색 질문에 대한 2~3문장 직답(숫자·조건·기준일) */
+  answer?: string;
+  /** AEO·GEO: 한눈에 보는 요약 3~5줄 */
+  keyPoints?: string[];
+  /** 사실·가격을 마지막으로 확인한 날(YYYY-MM-DD) */
+  checkedAt?: string;
+  /** 글 중간 견적 안내를 data/affiliate-links.json 의 active 링크 키로 지정 */
+  ctaKey?: string;
+  /** data/soomgo-prices.json 키. 가격 요약 상자와 견적 안내에 쓴다. */
+  priceKey?: string;
+  /** 쿠팡 상품 카드 후보 검색어(발급은 운영자가 data/coupang-picks-extra.json 에 반영) */
+  coupangQueries?: string[];
   affiliateNotice?: boolean;
   heroImage?: ArticleImage;
   breadcrumbs?: {
@@ -914,6 +926,7 @@ import { freezePreventionArticles } from "./freeze-prevention-article";
 import { boilerReplacementArticles } from "./boiler-replacement-article";
 import { boilerCheckArticles } from "./boiler-check-article";
 import { localRepairArticles } from "./local-repair/pages";
+import { mass500Articles } from "./mass500";
 
 export const articles: Article[] = [...enrichArticlesWithFieldImages([
   ...baseArticles,
@@ -957,6 +970,7 @@ export const articles: Article[] = [...enrichArticlesWithFieldImages([
   ...freezePreventionArticles,
   ...boilerReplacementArticles,
   ...boilerCheckArticles,
+  ...mass500Articles,
 ]), ...localRepairArticles];
 
 export const categoryMeta = {

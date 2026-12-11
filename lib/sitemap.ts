@@ -9,7 +9,7 @@ export function getSitemapEntries(): MetadataRoute.Sitemap {
     "2026-09-01",
   );
 
-  const fixed = ["", "/about", "/editorial-policy"].map((path, index) => ({
+  const fixed = ["", "/about", "/editorial-policy", "/partnership"].map((path, index) => ({
     url: `${SITE_URL}${path}`,
     lastModified: new Date(latestUpdate),
     changeFrequency: index === 0 ? ("weekly" as const) : ("monthly" as const),

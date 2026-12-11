@@ -17,7 +17,7 @@ export function Footer() {
         </div>
         <div>
           <strong>안내</strong>
-          <div className="footer-links"><Link href="/about">사이트 소개</Link><Link href="/editorial-policy">편집 원칙</Link></div>
+          <div className="footer-links"><Link href="/about">사이트 소개</Link><Link href="/editorial-policy">편집 원칙</Link><Link href="/partnership">제휴·광고 문의</Link></div>
         </div>
         <div>
           <strong>함께 보면 좋은 정보</strong>

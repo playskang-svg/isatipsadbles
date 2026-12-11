@@ -15,6 +15,7 @@ import { getShoppingGuide } from "@/lib/shopping";
 import { filterRestrictedArticles, filterRestrictedKeywords, getMovingService } from "@/lib/services";
 import { DEFAULT_OG_IMAGE, SITE_KEYWORDS, SITE_NAME, SITE_URL } from "@/lib/site";
 import { isAffiliateUrl, withLinkpriceUid } from "@/lib/affiliate";
+import { getExtraPicks, getExtraService, getPriceInfo, isoKst, won } from "@/lib/article-extras";
 
 export const dynamic = "force-dynamic";
 
@@ -84,12 +85,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const article = getArticle(decodeURIComponent(slug));
   if (!article || !isArticlePublished(article)) notFound();
   const shoppingGuide = getShoppingGuide(article.slug);
-  const coupangPicks = getArticlePicks(article.slug);
+  const coupangPicks = getArticlePicks(article.slug) ?? getExtraPicks(article.slug);
+  const priceInfo = getPriceInfo(article.priceKey);
   // 상품 카드는 지정 소제목 뒤에 놓되, 결론(마지막 소제목) 앞을 넘지 않게 한다.
   const coupangPicksAfter = coupangPicks ? Math.min(coupangPicks.after, Math.max(article.sections.length - 2, 0)) : -1;
   // 링크프라이스(숨고·VPN) 클릭은 u_id=글 슬러그로 어느 글에서 나왔는지 추적한다.
   const trackUrl = (href: string) => withLinkpriceUid(href, article.slug);
-  const rawService = article.cta ?? getMovingService(article.slug, article.keyword);
+  const rawService = article.cta ?? getMovingService(article.slug, article.keyword) ?? getExtraService(article);
   const movingService = rawService ? { ...rawService, url: trackUrl(rawService.url) } : undefined;
   const publishedArticles = getPublishedArticles();
   const publishedArticleHrefs = new Set(publishedArticles.map((item) => `/articles/${item.slug}`));
@@ -109,10 +111,15 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     headline: article.title,
     description: article.description,
     url: articleUrl,
-    datePublished: article.publishedAt,
-    dateModified: article.updatedAt,
+    datePublished: isoKst(article.publishedAt),
+    dateModified: isoKst(article.updatedAt),
     inLanguage: "ko-KR",
     articleSection: article.categoryLabel,
+    about: { "@type": "Thing", name: article.keyword },
+    ...(article.secondaryKeywords?.length ? { mentions: article.secondaryKeywords.slice(0, 6).map((name) => ({ "@type": "Thing", name })) } : {}),
+    ...(article.answer ? { abstract: article.answer } : {}),
+    speakable: { "@type": "SpeakableSpecification", cssSelector: [".answer-box", ".lead"] },
+    ...((article.sources?.length || article.source) ? { citation: [...(article.sources ?? []), ...(article.source ? [article.source] : [])].filter((item) => !isAffiliateUrl(item.url)).map((item) => ({ "@type": "CreativeWork", name: item.label, url: item.url })) } : {}),
     keywords: [article.keyword, ...(article.secondaryKeywords ?? []), article.categoryLabel, SITE_NAME, ...filterRestrictedKeywords(article.slug, SITE_KEYWORDS)],
     wordCount,
     isAccessibleForFree: true,
@@ -121,6 +128,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
     publisher: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL },
     ...(article.heroImage ? { image: `${SITE_URL}${article.heroImage.src}` } : {}),
   };
+  const howToSection = article.sections.find((section) => section.steps && section.steps.length >= 3);
+  const howToSchema = howToSection ? {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name: howToSection.heading,
+    step: howToSection.steps!.map((text, index) => ({ "@type": "HowToStep", position: index + 1, text })),
+  } : null;
   const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: article.faq.map((item) => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })) };
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -177,6 +191,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {regionTreeSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(regionTreeSchema) }} />}
+      {howToSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />}
       {(article.affiliateNotice || shoppingGuide || movingService || coupangPicks) && <p className="top-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 이 포스팅은 제휴마케팅이 포함된 광고로 커미션을 지급 받습니다.</p>}
       <header className={`article-hero article-${article.accent}`}>
         <div className="narrow-container">
@@ -188,7 +203,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
           <h1>{article.title}</h1>
           <p className="article-deck">{article.description}</p>
           {article.cta && <a className="hero-quote-button" href={trackUrl(article.cta.url)} target="_blank" rel="sponsored nofollow noopener noreferrer">{article.cta.buttonLabel} <span aria-hidden="true">↗</span></a>}
-          <div className="article-meta"><span>업데이트 {displayDate(article.updatedAt)}</span><span>{article.readingTime}분 읽기</span><span>편집팀</span></div>
+          <div className="article-meta"><span>업데이트 {displayDate(article.updatedAt)}</span>{article.checkedAt && <span>사실 확인 {displayDate(article.checkedAt)}</span>}<span>{article.readingTime}분 읽기</span><span>편집팀</span></div>
           {article.badges && <ul className="article-badges">{article.badges.map((badge) => <li key={badge}>{badge}</li>)}</ul>}
         </div>
       </header>
@@ -205,6 +220,24 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               <strong className="article-visual-title">{article.heroImage.title}</strong>
               {article.heroImage.caption && <figcaption>{article.heroImage.caption}</figcaption>}
             </figure>
+          )}
+          {article.answer && (
+            <section className="answer-box" aria-label="핵심 답변">
+              <strong className="answer-label">핵심 답변</strong>
+              <p>{article.answer}</p>
+              {article.keyPoints && article.keyPoints.length > 0 && <ul>{article.keyPoints.map((point) => <li key={point}>{point}</li>)}</ul>}
+            </section>
+          )}
+          {priceInfo && (
+            <aside className="price-box" aria-label="가격 참고">
+              <strong>{priceInfo.title} 공개 거래 가격</strong>
+              <dl>
+                <div><dt>최저</dt><dd>{won(priceInfo.min)}</dd></div>
+                <div className="price-avg"><dt>평균</dt><dd>{won(priceInfo.avg)}</dd></div>
+                <div><dt>최고</dt><dd>{won(priceInfo.max)}</dd></div>
+              </dl>
+              <p>숨고 가격정보 기준({priceInfo.checked.replaceAll("-", ".")} 확인). 고수가 낸 견적 데이터의 범위라 현장 조건에 따라 달라집니다. <a href={priceInfo.sourceUrl} target="_blank" rel="noopener noreferrer">원본 보기 ↗</a></p>
+            </aside>
           )}
           <p className="lead">{article.intro}</p>
           {!article.treeAtBottom && regionTreeBlock}
