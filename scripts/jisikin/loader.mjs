@@ -20,11 +20,18 @@ export async function resolve(specifier, context, nextResolve) {
     target = pathToFileURL(`${root}/${target.slice(2)}`).href;
   }
 
-  // @/ 별칭도 위에서 file: 주소가 되므로 확장자를 같이 메운다.
+  // @/ 별칭도 위에서 file: 주소가 되므로 확장자(.ts, /index.ts)를 같이 메운다.
   if (target.startsWith("./") || target.startsWith("../") || target.startsWith("file:")) {
     const candidate = new URL(target, context.parentURL);
-    if (!/\.[a-z]+$/u.test(candidate.pathname) && existsSync(`${fileURLToPath(candidate)}.ts`)) {
-      target = `${candidate.href}.ts`;
+    if (!/\.[a-z]+$/u.test(candidate.pathname)) {
+      const p = fileURLToPath(candidate);
+      if (existsSync(`${p}.ts`)) {
+        target = `${candidate.href}.ts`;
+      } else if (existsSync(`${p}/index.ts`)) {
+        target = `${candidate.href.replace(/\/$/, "")}/index.ts`;
+      } else if (existsSync(`${p}/index.mjs`)) {
+        target = `${candidate.href.replace(/\/$/, "")}/index.mjs`;
+      }
     }
   }
 
