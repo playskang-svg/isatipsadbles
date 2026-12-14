@@ -3,16 +3,16 @@
   "label": "이사팁스 (이사준비백서)",
   "domain": "isatips.adbles.com",
   "repo": "playskang-svg/isatipsadbles",
-  "scannedAt": "2026-12-13T09:21:53.649Z",
+  "scannedAt": "2026-12-14T09:39:15.365Z",
   "pagesCrawled": 200,
   "sitemapUrls": 0,
-  "externalChecked": 83,
+  "externalChecked": 96,
   "summary": {
     "high": 1,
-    "medium": 23,
-    "low": 5
+    "medium": 25,
+    "low": 1
   },
-  "occurrences": 29,
+  "occurrences": 27,
   "findings": [
     {
       "severity": "high",
@@ -167,6 +167,24 @@
     {
       "severity": "medium",
       "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/mattress-moving-how-to-guide",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-cosmetics-liquids-packing",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
       "page": "https://isatips.adbles.com/articles/self-storage-moving-guide",
       "href": "http://alphabox.co.kr/yakkwan",
       "text": "셀프스토리지 이용약관 예시(알파박스) ↗",
@@ -190,16 +208,6 @@
       "text": "국가법령정보센터 · 화물자동차 운수사업법(제11조 준수사항) ↗",
       "nav": false,
       "note": "경로에 슬래시가 겹쳤다"
-    },
-    {
-      "severity": "medium",
-      "kind": "dead-external-link",
-      "page": "https://isatips.adbles.com/articles/moving-dishes-packing-method",
-      "href": "https://www.uhaul.com/Tips/the-best-way-to-pack-for-moving-a-room-by-room-guide-to-packing-your-home",
-      "status": 404,
-      "refs": 3,
-      "text": "U-Haul · Room-by-Room Guide to Packing Your Home ↗",
-      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "medium",
@@ -232,46 +240,20 @@
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://isatips.adbles.com/articles/moving-preparation-checklist",
-      "href": "https://www.kca.go.kr/home/sub.do?menukey=4005&mode=view&no=1000120619",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://isatips.adbles.com/articles/moving-company-quote-comparison",
-      "href": "https://www.kca.go.kr/home/sub.do?menukey=4005&mode=view&no=1004458186",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/moving-cash-receipt-guide",
+      "href": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2471&cntntsId=7795",
+      "status": 400,
+      "refs": 1,
+      "text": "국세청 · 현금영수증 발급의무 안내 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "low",
       "kind": "external-unreachable",
       "page": "https://isatips.adbles.com/articles/moving-damage-compensation-claim",
       "href": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=629&ccfNo=3&cciNo=1&cnpClsNo=1",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://isatips.adbles.com/articles/ladder-truck-booking-checklist",
-      "href": "https://www.kca.go.kr/home/board/download.do?bid=00000013&did=1003750429&fno=10044310&menukey=4002",
-      "status": 0,
-      "error": "fetch failed",
-      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
-    },
-    {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://isatips.adbles.com/articles/gyeonggi-002-aircon-install",
-      "href": "https://www.kca.go.kr/odr/bj/br/osBjDecisionExamDetW.do?brdId=00000007&dataStts=Y&seq=1001243735",
       "status": 0,
       "error": "fetch failed",
       "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
