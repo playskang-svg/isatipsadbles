@@ -1,7 +1,7 @@
 {
   "site": "isatips",
   "domain": "isatips.adbles.com",
-  "checkedAt": "2026-12-12T09:06:57.634Z",
+  "checkedAt": "2026-12-15T13:40:03.663Z",
   "engine": "naver",
   "results": [
     {
@@ -90,7 +90,7 @@
     },
     {
       "keyword": "이사 파손 보상 30일",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "이사 전입신고 확정일자",
