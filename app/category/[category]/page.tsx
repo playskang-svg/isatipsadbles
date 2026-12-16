@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticleCard } from "@/components/ArticleCard";
+import { TenpingBanner } from "@/components/TenpingBanner";
 import { categoryMeta, getPublishedArticles } from "@/lib/articles";
 import { localRepairIndex } from "@/lib/local-repair/pages";
 import { repairRegionalIndex } from "@/lib/repair-regional-pages";
@@ -87,7 +88,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(categorySchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <header className="listing-hero"><div className="container"><nav className="breadcrumb"><Link href="/">홈</Link><span>›</span><span>{meta.label}</span></nav><p className="eyebrow">CATEGORY</p><h1>{meta.label}</h1><p>{meta.description}</p></div></header>
-      <section className="section"><div className="container"><div className="listing-bar"><strong>{schemaItems.length}개의 글</strong><span>최근 업데이트 순</span></div><div className="article-grid">{featuredItems.map((article) => <ArticleCard key={article.slug} article={article} />)}</div></div></section>
+      <section className="section"><div className="container"><div className="listing-bar"><strong>{schemaItems.length}개의 글</strong><span>최근 업데이트 순</span></div><div className="article-grid">{featuredItems.map((article) => <ArticleCard key={article.slug} article={article} />)}</div>{(category === "home-care" || category === "repair-install") && <TenpingBanner campaign="zipdoc" variant="wide" placement={`category-${category}`} />}</div></section>
       {localGroups.length > 0 && (
         <section className="section regional-service-index-section">
           <div className="container">

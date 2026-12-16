@@ -45,6 +45,11 @@ window.addEventListener('load', function () {
   };
   if ('requestIdleCallback' in window) requestIdleCallback(load, { timeout: 3000 });
   else setTimeout(load, 1500);
+});
+// 텐핑 광고 배너 클릭을 GA4 이벤트로 남긴다(data-ad-placement = 캠페인:위치).
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[data-ad-placement]') : null;
+  if (a) { var t = (a.getAttribute('data-ad-placement') || '').split(':'); gtag('event', 'affiliate_click', { network: 'tenping', campaign: t[0], placement: t.slice(1).join(':') }); }
 });`,
           }}
         />

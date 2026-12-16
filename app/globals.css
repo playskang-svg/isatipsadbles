@@ -421,3 +421,22 @@ a { color:inherit; text-decoration:none; }
 .partner-form .form-status { margin:0; font-size:14px; font-weight:700; }
 .partner-form .hp { position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden; }
 @media (max-width:860px){ .partner-grid{grid-template-columns:1fr} .partner-page{padding-top:100px} }
+
+/* 텐핑 소문내기 배너(집닥·클린데이즈·청소매니아) */
+.tenping-banner { margin:0 0 56px; padding:14px; border:1px solid #dae2e3; background:#fff; }
+.tenping-disclosure { display:flex; gap:7px; align-items:flex-start; margin:0 0 10px; color:var(--muted); font-size:12px; line-height:1.5; }
+.tenping-disclosure span { flex:none; padding:1px 5px; border:1px solid currentColor; font-size:10px; font-weight:700; letter-spacing:.04em; }
+.tenping-image { display:block; }
+.tenping-image img { display:block; width:100%; height:auto; }
+.tenping-copy { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:18px; align-items:center; margin-top:14px; }
+.tenping-copy p { margin:0; font-size:15px; line-height:1.6; }
+.tenping-button { display:inline-flex; gap:6px; align-items:center; padding:13px 18px; background:#e8542e; color:#fff; font-weight:700; font-size:15px; white-space:nowrap; text-decoration:none; }
+.tenping-button:hover { background:#c9431f; color:#fff; }
+.zipdoc-section { padding-top:0; }
+.zipdoc-section .tenping-banner { max-width:900px; margin:0 auto; }
+.listing-hero + .section .tenping-banner { max-width:900px; margin:48px auto 0; }
+.article-aside .tenping-banner { margin:28px 0 0; padding:10px; }
+.article-aside .tenping-copy { grid-template-columns:1fr; gap:10px; }
+.article-aside .tenping-copy p { display:none; }
+.article-aside .tenping-button { justify-content:center; padding:10px 12px; font-size:13px; white-space:normal; }
+@media (max-width:640px) { .tenping-copy { grid-template-columns:1fr; } .tenping-button { justify-content:center; } }

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArticleCard } from "@/components/ArticleCard";
 import { SearchBox } from "@/components/SearchBox";
+import { TenpingBanner } from "@/components/TenpingBanner";
 import { categoryMeta, getPublishedArticles } from "@/lib/articles";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -81,6 +82,12 @@ export default function Home() {
           <div className="section-heading"><div><p className="eyebrow dark">FIRST CHECK</p><h2>가장 먼저 읽을 글</h2></div><Link href="/category/planning" className="text-link">이사 준비 전체 보기 →</Link></div>
           {articles[0] && <ArticleCard article={articles[0]} featured />}
           <div className="article-grid">{articles.slice(1, 4).map((article) => <ArticleCard key={article.slug} article={article} />)}</div>
+        </div>
+      </section>
+
+      <section className="section zipdoc-section">
+        <div className="container">
+          <TenpingBanner campaign="zipdoc" variant="wide" placement="home" lead="이사와 함께 도배·바닥·욕실 리모델링을 계획 중이라면, 집닥에서 인테리어 비용을 확인하고 여러 업체의 무료 비교견적을 받아 보세요." />
         </div>
       </section>
 

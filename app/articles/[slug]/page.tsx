@@ -8,6 +8,7 @@ import { CoupangPicks } from "@/components/CoupangPicks";
 import { MaterialPicks } from "@/components/MaterialPicks";
 import { ServiceCta } from "@/components/ServiceCta";
 import { ShoppingPicks } from "@/components/ShoppingPicks";
+import { TenpingBanner, ZIPDOC_LIGHT_LEAD, cleaningCampaign, zipdocFit } from "@/components/TenpingBanner";
 import { getArticle, getPublishedArticles, isArticlePublished } from "@/lib/articles";
 import { getArticlePicks } from "@/lib/coupang-picks";
 import { getInternalLinkRecommendations } from "@/lib/internal-links";
@@ -87,6 +88,16 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
   const shoppingGuide = getShoppingGuide(article.slug);
   const coupangPicks = getArticlePicks(article.slug) ?? getExtraPicks(article.slug);
   const priceInfo = getPriceInfo(article.priceKey);
+  // 텐핑 배너(한 페이지 최대 2개, 청소 배너는 1개만).
+  // 집닥: 인테리어·수리 글은 본문 중간(+청소 배너가 없으면 사이드바), 일반 이사 글은 결론 뒤 1개, 행정 글은 없음.
+  // 청소(클린데이즈/청소매니아 중 하나): 이사청소·입주·이사 당일·체크리스트 글의 결론 직전.
+  const zipdoc = zipdocFit(article);
+  const cleaning = cleaningCampaign(article);
+  const lastSection = article.sections.length - 1;
+  const cleaningAfter = cleaning ? Math.max(lastSection - 1, 0) : -1;
+  let zipdocAfter = zipdoc === "core" ? (lastSection >= 3 ? Math.max(2, Math.floor(article.sections.length / 2)) : lastSection) : zipdoc === "light" ? lastSection : -1;
+  if (cleaning && zipdocAfter !== -1 && zipdocAfter === cleaningAfter) zipdocAfter = zipdoc === "light" || cleaningAfter === lastSection ? -1 : lastSection;
+  const zipdocAside = zipdoc === "core" && (!cleaning || zipdocAfter === -1);
   // 상품 카드는 지정 소제목 뒤에 놓되, 결론(마지막 소제목) 앞을 넘지 않게 한다.
   const coupangPicksAfter = coupangPicks ? Math.min(coupangPicks.after, Math.max(article.sections.length - 2, 0)) : -1;
   // 링크프라이스(숨고·VPN) 클릭은 u_id=글 슬러그로 어느 글에서 나왔는지 추적한다.
@@ -211,6 +222,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
         <aside className="article-aside">
           <strong>이 글의 핵심</strong><p>{article.intro}</p><span className="aside-line" />
           <nav className="article-toc" aria-label="글 목차"><strong>목차</strong><ol>{article.sections.map((section, index) => <li key={section.heading}><a href={`#section-${index + 1}`}>{section.heading}</a></li>)}</ol></nav>
+          {zipdocAside && <TenpingBanner campaign="zipdoc" variant="square" placement={`aside-${article.slug}`} />}
         </aside>
         <div className="article-content">
           <details className="mobile-toc"><summary>이 글의 목차</summary><ol>{article.sections.map((section, index) => <li key={section.heading}><span className="mobile-toc-index" aria-hidden="true">{index + 1}</span><a href={`#section-${index + 1}`}>{section.heading}</a></li>)}</ol></details>
@@ -282,6 +294,8 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
               })()}
               {index === 1 && article.quoteBanner && <QuoteBanner headline={article.quoteBanner.headline} sub={article.quoteBanner.sub} url={trackUrl(article.quoteBanner.url)} />}
               {index === 1 && !article.quoteBanner && movingService && <ServiceCta service={movingService} />}
+              {index === zipdocAfter && <TenpingBanner campaign="zipdoc" variant="wide" placement={`${zipdoc === "core" ? "mid" : "end"}-${article.slug}`} lead={zipdoc === "light" ? ZIPDOC_LIGHT_LEAD : undefined} />}
+              {cleaning && index === cleaningAfter && <TenpingBanner campaign={cleaning} variant="wide" placement={`pre-conclusion-${article.slug}`} />}
             </Fragment>
           ))}
           {shoppingGuide && <ShoppingPicks guide={shoppingGuide} />}
