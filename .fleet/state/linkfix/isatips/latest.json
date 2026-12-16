@@ -3,16 +3,16 @@
   "label": "이사팁스 (이사준비백서)",
   "domain": "isatips.adbles.com",
   "repo": "playskang-svg/isatipsadbles",
-  "scannedAt": "2026-12-15T15:39:45.461Z",
+  "scannedAt": "2026-12-16T09:48:27.312Z",
   "pagesCrawled": 200,
   "sitemapUrls": 0,
-  "externalChecked": 111,
+  "externalChecked": 121,
   "summary": {
     "high": 1,
-    "medium": 36,
-    "low": 3
+    "medium": 41,
+    "low": 2
   },
-  "occurrences": 40,
+  "occurrences": 44,
   "findings": [
     {
       "severity": "high",
@@ -221,6 +221,15 @@
     {
       "severity": "medium",
       "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/new-home-furniture-layout-measurement",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
       "page": "https://isatips.adbles.com/articles/self-storage-moving-guide",
       "href": "http://alphabox.co.kr/yakkwan",
       "text": "셀프스토리지 이용약관 예시(알파박스) ↗",
@@ -276,6 +285,16 @@
     {
       "severity": "medium",
       "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/apartment-pre-inspection-checklist-items",
+      "href": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1020357833",
+      "status": 404,
+      "refs": 3,
+      "text": "국가법령정보센터 · 주택법 시행령 제53조의2(사전방문 결과 조치) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
       "page": "https://isatips.adbles.com/articles/move-in-fair-contract-caution",
       "href": "https://www.law.go.kr/LSW//admRulInfoP.do?admRulSeq=2100000272822&chrClsCd=010201",
       "status": 404,
@@ -291,6 +310,26 @@
       "status": 404,
       "refs": 1,
       "text": "국가법령정보센터 · 방문판매법 제8조(청약철회등) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/moving-with-dog-adjustment-guide",
+      "href": "https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=180231",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 동물보호법 시행령 제11조 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/housewarming-party-preparation-checklist",
+      "href": "https://www.foodsafetykorea.go.kr/portal/boardDetail.do?bbs_no=bbs001&menu_grp=MENU_NEW01&menu_no=3120&ntctxt_no=1094593",
+      "status": 404,
+      "refs": 1,
+      "text": "식품안전나라 · 식중독 예방을 위한 6대 수칙 ↗",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -326,21 +365,21 @@
     {
       "severity": "medium",
       "kind": "dead-external-link",
-      "page": "https://isatips.adbles.com/articles/moving-cash-receipt-guide",
-      "href": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2471&cntntsId=7795",
-      "status": 400,
+      "page": "https://isatips.adbles.com/articles/moving-card-payment-guide",
+      "href": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029473169",
+      "status": 404,
       "refs": 1,
-      "text": "국세청 · 현금영수증 발급의무 안내 ↗",
+      "text": "국가법령정보센터 · 여신전문금융업법 제19조 ↗",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "medium",
       "kind": "dead-external-link",
-      "page": "https://isatips.adbles.com/articles/redevelopment-moving-allowance-guide",
-      "href": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=124850",
-      "status": 404,
+      "page": "https://isatips.adbles.com/articles/moving-cash-receipt-guide",
+      "href": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2471&cntntsId=7795",
+      "status": 400,
       "refs": 1,
-      "text": "국가법령정보센터 · 토지보상법 시행규칙 제55조(동산의 이전비 보상 등) ↗",
+      "text": "국세청 · 현금영수증 발급의무 안내 ↗",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -354,13 +393,14 @@
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
-      "severity": "low",
-      "kind": "external-unreachable",
-      "page": "https://isatips.adbles.com/articles/mattress-moving-how-to-guide",
-      "href": "https://bettersleep.org/blog/how-to-move-a-mattress",
-      "status": 504,
-      "error": null,
-      "note": "504 — 일시적일 수 있어 다음 회차에 다시 본다"
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/moving-subcontract-team-check",
+      "href": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1033345395",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 화물자동차 운수사업법 제2조(정의) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
       "severity": "low",
