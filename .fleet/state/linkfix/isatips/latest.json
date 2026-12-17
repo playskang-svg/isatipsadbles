@@ -3,16 +3,16 @@
   "label": "이사팁스 (이사준비백서)",
   "domain": "isatips.adbles.com",
   "repo": "playskang-svg/isatipsadbles",
-  "scannedAt": "2026-12-16T09:48:27.312Z",
+  "scannedAt": "2026-12-17T02:21:04.534Z",
   "pagesCrawled": 200,
   "sitemapUrls": 0,
-  "externalChecked": 121,
+  "externalChecked": 130,
   "summary": {
     "high": 1,
-    "medium": 41,
-    "low": 2
+    "medium": 42,
+    "low": 9
   },
-  "occurrences": 44,
+  "occurrences": 52,
   "findings": [
     {
       "severity": "high",
@@ -230,6 +230,15 @@
     {
       "severity": "medium",
       "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-app-selection-criteria",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
       "page": "https://isatips.adbles.com/articles/self-storage-moving-guide",
       "href": "http://alphabox.co.kr/yakkwan",
       "text": "셀프스토리지 이용약관 예시(알파박스) ↗",
@@ -328,18 +337,8 @@
       "page": "https://isatips.adbles.com/articles/housewarming-party-preparation-checklist",
       "href": "https://www.foodsafetykorea.go.kr/portal/boardDetail.do?bbs_no=bbs001&menu_grp=MENU_NEW01&menu_no=3120&ntctxt_no=1094593",
       "status": 404,
-      "refs": 1,
-      "text": "식품안전나라 · 식중독 예방을 위한 6대 수칙 ↗",
-      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
-    },
-    {
-      "severity": "medium",
-      "kind": "dead-external-link",
-      "page": "https://isatips.adbles.com/articles/truck-rental-self-moving-guide",
-      "href": "https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1012911685",
-      "status": 404,
       "refs": 2,
-      "text": "국가법령정보센터 · 화물자동차 운수사업법 제56조 ↗",
+      "text": "식품안전나라 · 식중독 예방을 위한 6대 수칙 ↗",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
     },
     {
@@ -385,6 +384,16 @@
     {
       "severity": "medium",
       "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/redevelopment-moving-allowance-guide",
+      "href": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=124850",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 토지보상법 시행규칙 제55조(동산의 이전비 보상 등) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
       "page": "https://isatips.adbles.com/articles/moving-company-insurance-check",
       "href": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260603&lsiSeq=286309",
       "status": 404,
@@ -401,6 +410,62 @@
       "refs": 1,
       "text": "국가법령정보센터 · 화물자동차 운수사업법 제2조(정의) ↗",
       "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/self-wallpapering-guide",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/single-room-wallpaper-cost-guide",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/electric-contractor-selection-guide",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/repair-keyword-017-bathroom-door",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/repair-keyword-037-interior-door",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/repair-keyword-040-sliding-middle-door",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/resident-registration-notice-service",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
     },
     {
       "severity": "low",

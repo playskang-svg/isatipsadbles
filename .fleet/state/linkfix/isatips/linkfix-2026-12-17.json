@@ -1,0 +1,505 @@
+{
+  "site": "isatips",
+  "label": "이사팁스 (이사준비백서)",
+  "domain": "isatips.adbles.com",
+  "repo": "playskang-svg/isatipsadbles",
+  "scannedAt": "2026-12-17T02:21:04.534Z",
+  "pagesCrawled": 200,
+  "sitemapUrls": 0,
+  "externalChecked": 130,
+  "summary": {
+    "high": 1,
+    "medium": 42,
+    "low": 9
+  },
+  "occurrences": 52,
+  "findings": [
+    {
+      "severity": "high",
+      "kind": "no-sitemap",
+      "page": "https://isatips.adbles.com",
+      "note": "sitemap.xml이 없다. 색인 제출과 고아 문서 판정의 기준선이 사라진다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/son-eomneun-nal-2027-moving-calendar",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/april-2027-son-eomneun-nal-moving-dates",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/may-2027-son-eomneun-nal-moving-dates",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/june-2027-son-eomneun-nal-moving-dates",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/how-to-choose-moving-date-checklist",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-morning-vs-afternoon-time-slot",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/day-before-moving-checklist",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/summer-heatwave-moving-preparation-guide",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/first-solo-studio-moving-checklist",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/aquarium-fish-tank-moving-guide",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/houseplant-moving-packing-guide",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-valuables-important-documents-guide",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-packing-order-room-by-room",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/move-in-day-home-inspection-checklist",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-clothes-packing-tips",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-books-packing-guide",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/mattress-moving-how-to-guide",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-cosmetics-liquids-packing",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-basket-vs-box-choice",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-mirror-picture-frame-packing",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-butane-spray-hazardous-items",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-comforter-bedding-packing",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/new-home-furniture-layout-measurement",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/moving-app-selection-criteria",
+      "href": "http://www.xn--o39a150b12ef3p.org/Agreement.aspx",
+      "text": "허가이사종합정보 · 이사화물 표준약관 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/self-storage-moving-guide",
+      "href": "http://alphabox.co.kr/yakkwan",
+      "text": "셀프스토리지 이용약관 예시(알파박스) ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/storage-moving-appliance-care",
+      "href": "http://alphabox.co.kr/yakkwan",
+      "text": "셀프스토리지 이용약관 예시(알파박스) ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "http-to-https",
+      "page": "https://isatips.adbles.com/articles/returning-home-moving-customs-guide",
+      "href": "http://easylaw.go.kr/CSP/CnpClsMain.laf?ccfNo=4&cciNo=1&cnpClsNo=1&csmSeq=699&popMenu=ov",
+      "text": "찾기 쉬운 생활법령 · 해외유학자 귀국 이사 ↗",
+      "nav": false,
+      "note": "http 링크. https로 올려야 한다"
+    },
+    {
+      "severity": "medium",
+      "kind": "double-slash",
+      "page": "https://isatips.adbles.com/articles/move-in-fair-contract-caution",
+      "href": "https://www.law.go.kr/LSW//admRulInfoP.do?admRulSeq=2100000272822&chrClsCd=010201",
+      "text": "공정거래위원회 · 특수판매에서의 소비자보호 지침 ↗",
+      "nav": false,
+      "note": "경로에 슬래시가 겹쳤다"
+    },
+    {
+      "severity": "medium",
+      "kind": "double-slash",
+      "page": "https://isatips.adbles.com/articles/long-distance-yongdal-moving-cost",
+      "href": "https://www.law.go.kr/LSW//lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260701&lsiSeq=286393&urlMode=lsInfoP",
+      "text": "국가법령정보센터 · 화물자동차 운수사업법(제11조 준수사항) ↗",
+      "nav": false,
+      "note": "경로에 슬래시가 겹쳤다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/apartment-pre-inspection-checklist-items",
+      "href": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026810241",
+      "status": 404,
+      "refs": 3,
+      "text": "국가법령정보센터 · 주택법 제48조의2(사전방문 등) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/apartment-pre-inspection-checklist-items",
+      "href": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1020357833",
+      "status": 404,
+      "refs": 3,
+      "text": "국가법령정보센터 · 주택법 시행령 제53조의2(사전방문 결과 조치) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/move-in-fair-contract-caution",
+      "href": "https://www.law.go.kr/LSW//admRulInfoP.do?admRulSeq=2100000272822&chrClsCd=010201",
+      "status": 404,
+      "refs": 1,
+      "text": "공정거래위원회 · 특수판매에서의 소비자보호 지침 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/move-in-fair-contract-caution",
+      "href": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1026853037",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 방문판매법 제8조(청약철회등) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/moving-with-dog-adjustment-guide",
+      "href": "https://law.go.kr/lsLinkCommonInfo.do?lspttninfSeq=180231",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 동물보호법 시행령 제11조 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/housewarming-party-preparation-checklist",
+      "href": "https://www.foodsafetykorea.go.kr/portal/boardDetail.do?bbs_no=bbs001&menu_grp=MENU_NEW01&menu_no=3120&ntctxt_no=1094593",
+      "status": 404,
+      "refs": 2,
+      "text": "식품안전나라 · 식중독 예방을 위한 6대 수칙 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/private-yongdal-driver-check",
+      "href": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1019758633",
+      "status": 404,
+      "refs": 6,
+      "text": "국가법령정보센터 · 화물자동차 운수사업법 제35조 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/long-distance-yongdal-moving-cost",
+      "href": "https://www.law.go.kr/LSW//lsInfoP.do?ancYnChk=0&chrClsCd=010202&efYd=20260701&lsiSeq=286393&urlMode=lsInfoP",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 화물자동차 운수사업법(제11조 준수사항) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/moving-card-payment-guide",
+      "href": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029473169",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 여신전문금융업법 제19조 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/moving-cash-receipt-guide",
+      "href": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2471&cntntsId=7795",
+      "status": 400,
+      "refs": 1,
+      "text": "국세청 · 현금영수증 발급의무 안내 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/redevelopment-moving-allowance-guide",
+      "href": "https://law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&lspttninfSeq=124850",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 토지보상법 시행규칙 제55조(동산의 이전비 보상 등) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/moving-company-insurance-check",
+      "href": "https://www.law.go.kr/LSW/lsInfoR.do?ancYnChk=0&chrClsCd=010202&efYd=20260603&lsiSeq=286309",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 화물자동차 운수사업법 시행령 ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "medium",
+      "kind": "dead-external-link",
+      "page": "https://isatips.adbles.com/articles/moving-subcontract-team-check",
+      "href": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?lsJoLnkSeq=1033345395",
+      "status": 404,
+      "refs": 1,
+      "text": "국가법령정보센터 · 화물자동차 운수사업법 제2조(정의) ↗",
+      "note": "외부 링크가 죽었다. 대체 출처를 찾거나 링크를 걷어낸다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/self-wallpapering-guide",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/single-room-wallpaper-cost-guide",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/electric-contractor-selection-guide",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/repair-keyword-017-bathroom-door",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/repair-keyword-037-interior-door",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/repair-keyword-040-sliding-middle-door",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "internal-unreachable",
+      "page": "https://isatips.adbles.com/articles/resident-registration-notice-service",
+      "status": 503,
+      "error": null,
+      "note": "503 — 서버가 일시적으로 못 받는 상태다. 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://isatips.adbles.com/articles/apartment-pre-inspection-checklist-items",
+      "href": "https://molit.go.kr/USR/policyData/m_34681/dtl.jsp?id=4868",
+      "status": 0,
+      "error": "리다이렉트 5회 초과",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    },
+    {
+      "severity": "low",
+      "kind": "external-unreachable",
+      "page": "https://isatips.adbles.com/articles/moving-damage-compensation-claim",
+      "href": "https://m.easylaw.go.kr/MOB/CsmInfoRetrieve.laf?csmSeq=629&ccfNo=3&cciNo=1&cnpClsNo=1",
+      "status": 0,
+      "error": "fetch failed",
+      "note": "응답없음 — 일시적일 수 있어 다음 회차에 다시 본다"
+    }
+  ],
+  "detail": {},
+  "autoFixable": [
+    "dead-anchor",
+    "empty-href",
+    "javascript-void",
+    "placeholder-url",
+    "http-to-https",
+    "double-slash"
+  ],
+  "reportOnly": [
+    "dead-external-link",
+    "external-unreachable",
+    "orphan-page",
+    "redirect-chain",
+    "noindex"
+  ]
+}
