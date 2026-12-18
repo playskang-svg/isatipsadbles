@@ -1,7 +1,7 @@
 {
   "site": "isatips",
   "domain": "isatips.adbles.com",
-  "checkedAt": "2026-09-12T20:05:58.603Z",
+  "checkedAt": "2026-12-18T21:32:05.291Z",
   "engine": "naver",
   "results": [
     {
@@ -70,7 +70,7 @@
     },
     {
       "keyword": "천안 서북구 이사",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안 이사업체",
