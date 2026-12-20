@@ -3,7 +3,7 @@
   "label": "이사팁스",
   "domain": "isatips.adbles.com",
   "repo": "playskang-svg/isatipsadbles",
-  "updatedAt": "2026-12-19T20:53:02.337Z",
+  "updatedAt": "2026-12-20T21:04:09.815Z",
   "updatedBy": "actions",
   "networks": [
     "숨고(LinkPrice) 견적 딥링크",
@@ -18,13 +18,6 @@
   },
   "needs": [],
   "history": [
-    {
-      "at": "2026-11-20T00:16:19.239Z",
-      "by": "actions",
-      "open": 0,
-      "new": 0,
-      "resolved": 0
-    },
     {
       "at": "2026-11-20T23:39:36.302Z",
       "by": "actions",
@@ -223,6 +216,13 @@
     },
     {
       "at": "2026-12-19T20:53:02.337Z",
+      "by": "actions",
+      "open": 0,
+      "new": 0,
+      "resolved": 0
+    },
+    {
+      "at": "2026-12-20T21:04:09.815Z",
       "by": "actions",
       "open": 0,
       "new": 0,
