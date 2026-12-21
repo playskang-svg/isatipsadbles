@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRef } from "react";
 import { navItems, SITE_NAME } from "@/lib/site";
 import { consultationUrl } from "@/lib/services";
+import { LangSwitcher } from "@/components/LangSwitcher";
 
 export function Header() {
   const mobileMenuRef = useRef<HTMLDetailsElement>(null);
@@ -51,6 +52,7 @@ export function Header() {
             <Link href="/partnership" onClick={closeMobileMenu}>제휴·광고 문의<span aria-hidden="true">→</span></Link>
           </nav>
         </details>
+        <LangSwitcher />
         <a href={consultationUrl} className="header-cta" target="_blank" rel="sponsored noopener noreferrer">빠른견적 <span aria-hidden="true">↗</span></a>
       </div>
     </header>
