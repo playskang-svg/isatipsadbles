@@ -11,12 +11,13 @@ const T:Record<string,Record<string,string>>={
  zh:{quick:"快速报价",about:"关于本站",partner:"合作咨询",menu:"主菜单",open:"打开菜单",home:"首页",regional:"按地区"},
  vi:{quick:"Báo giá nhanh",about:"Giới thiệu",partner:"Hợp tác",menu:"Menu chính",open:"Mở menu",home:"trang chủ",regional:"Theo khu vực"},
 };
+const CITY:Record<string,Record<string,string>>={en:{"인천 집수리":"Incheon home repair","천안 집수리":"Cheonan home repair","용인 집수리":"Yongin home repair","평택 집수리":"Pyeongtaek home repair"},zh:{"인천 집수리":"仁川家居维修","천안 집수리":"天安家居维修","용인 집수리":"龙仁家居维修","평택 집수리":"平泽家居维修"},vi:{"인천 집수리":"Sửa nhà Incheon","천안 집수리":"Sửa nhà Cheonan","용인 집수리":"Sửa nhà Yongin","평택 집수리":"Sửa nhà Pyeongtaek"}};
 const CAT:Record<string,string>={"/category/planning":"catPlanning","/category/quotes":"catQuotes","/category/repair-install":"catRepair","/category/admin":"catAdmin","/category/home-care":"catHome","/category/regional":"catRegional"};
 export function Header(){
  const pathname=usePathname()||"/"; const seg=pathname.split("/")[1];
  const lang:Lang|null=isLang(seg)?seg:null;
  const t=lang?T[lang]:null; const name=lang?ui[lang].siteName:SITE_NAME;
- const label=(href:string,ko:string)=>lang&&CAT[href]?ui[lang][CAT[href]]:ko;
+ const label=(href:string,ko:string)=>lang?(CAT[href]?ui[lang][CAT[href]]:(CITY[lang][ko]||ko)):ko;
  const href=(h:string)=>lang?`/${lang}${h}`:h;
  const mobileMenuRef=useRef<HTMLDetailsElement>(null);
  const closeMobileMenu=()=>mobileMenuRef.current?.removeAttribute("open");
