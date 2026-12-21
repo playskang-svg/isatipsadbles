@@ -72,7 +72,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     description: article.description,
     ...(article.googleNoindex ? { robots: { index: true, follow: true, googleBot: { index: false, follow: true } } } : {}),
     keywords: [article.keyword, ...(article.secondaryKeywords ?? []), article.categoryLabel, SITE_NAME, ...filterRestrictedKeywords(article.slug, SITE_KEYWORDS)],
-    alternates: { canonical: `/articles/${encodeURI(article.slug)}` },
+    alternates: { canonical: `/articles/${encodeURI(article.slug)}`, ...(coreSlugs.includes(article.slug) ? { languages: hreflangAlternates(`/articles/${article.slug}`) } : {}) },
     authors: [{ name: `${SITE_NAME} 편집팀`, url: "/about" }],
     category: article.categoryLabel,
     openGraph: { type: "article", title: article.title, description: article.description, url: `/articles/${encodeURI(article.slug)}`, siteName: SITE_NAME, locale: "ko_KR", publishedTime: article.publishedAt, modifiedTime: article.updatedAt, authors: [SITE_NAME], section: article.categoryLabel, tags: [article.keyword, article.categoryLabel], images: [ogImage] },
