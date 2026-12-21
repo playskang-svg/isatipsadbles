@@ -17,6 +17,7 @@ import { filterRestrictedArticles, filterRestrictedKeywords, getMovingService } 
 import { DEFAULT_OG_IMAGE, SITE_KEYWORDS, SITE_NAME, SITE_URL } from "@/lib/site";
 import { isAffiliateUrl, withLinkpriceUid } from "@/lib/affiliate";
 import { getExtraPicks, getExtraService, getPriceInfo, isoKst, won } from "@/lib/article-extras";
+import { coreSlugs, hreflangAlternates } from "@/lib/i18n";
 
 export const dynamic = "force-dynamic";
 
