@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { SkipLink } from "@/components/SkipLink";
 import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_URL, SITE_DESCRIPTION, SITE_KEYWORDS, SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -55,7 +56,7 @@ document.addEventListener('click', function (e) {
         />
       </head>
       <body>
-        <a className="skip-link" href="#main-content">본문 바로가기</a>
+        <SkipLink />
         <Header />
         <main id="main-content">{children}</main>
         <Footer />

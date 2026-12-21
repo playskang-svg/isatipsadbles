@@ -13,9 +13,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   if (!isLang(lang)) return {};
   const t = ui[lang];
   return {
-    title: t.siteName, description: t.heroDesc,
+    title: { absolute: t.siteName }, description: t.heroDesc,
     alternates: { canonical: `/${lang}`, languages: hreflangAlternates("/") },
-    openGraph: { type: "website", locale: ogLocale[lang], siteName: t.siteName, title: t.siteName, description: t.heroDesc, url: `/${lang}` },
+    openGraph: { type: "website", locale: ogLocale[lang], siteName: t.siteName, title: { absolute: t.siteName }, description: t.heroDesc, url: `/${lang}` },
   };
 }
 

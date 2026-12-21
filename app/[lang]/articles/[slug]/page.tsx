@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   if (!a) return {};
   const path = `/articles/${slug}`;
   return {
-    title: a.title, description: a.description,
+    title: { absolute: `${a.title} | ${ui[lang].siteName}` }, description: a.description,
     alternates: { canonical: `/${lang}${path}`, languages: hreflangAlternates(path) },
     openGraph: { type: "article", locale: ogLocale[lang], title: a.title, description: a.description, url: `/${lang}${path}`, siteName: ui[lang].siteName },
   };
@@ -33,7 +33,7 @@ export default async function LangArticle({ params }: { params: Promise<{ lang: 
   const ko = getArticle(slug);
   if (!a || !ko) notFound();
   const t = ui[lang];
-  const picks = getArticlePicks(slug) ?? getExtraPicks(slug);
+  const picks = getArticlePicks(slug) ?? getExtraPicks(slug) ?? getArticlePicks("packing-vs-half-packing-moving-difference");
   const url = `${SITE_URL}/${lang}/articles/${slug}`;
   const schema = {
     "@context": "https://schema.org", "@type": "BlogPosting", headline: a.title, description: a.description,
@@ -53,7 +53,7 @@ export default async function LangArticle({ params }: { params: Promise<{ lang: 
         <div className="narrow-container">
           <nav className="breadcrumb" aria-label="breadcrumb">
             <Link href={`/${lang}`}>{t.home}</Link><span>›</span>
-            <Link href={`/${lang}/category/${ko.category}`}>{ko.categoryLabel}</Link>
+            <Link href={`/${lang}/category/${ko.category}`}>{({planning:t.catPlanning,quotes:t.catQuotes,'repair-install':t.catRepair,admin:t.catAdmin,'home-care':t.catHome,regional:t.catRegional} as Record<string,string>)[ko.category] || ko.categoryLabel}</Link>
           </nav>
           <h1>{a.title}</h1>
           <p className="article-deck">{a.description}</p>
@@ -69,11 +69,12 @@ export default async function LangArticle({ params }: { params: Promise<{ lang: 
         <p className="lead">{a.intro}</p>
         <h2>{t.points}</h2>
         <ul>{a.points.map((p) => <li key={p}>{p}</li>)}</ul>
-        <CoupangBanner bannerKey="default" />
+        {picks && <CoupangPicks items={picks.items.slice(0,1)} lang={lang} />}
         <h2>{t.checklist}</h2>
         <ul>{a.checklist.map((c) => <li key={c}>{c}</li>)}</ul>
-        {picks && <CoupangPicks items={picks.items} />}
+        {picks && <CoupangPicks items={picks.items.slice(1,2)} lang={lang} />}
         <ShoppingConnectPicks slug={slug} buttonLabel={t.shopButton} />
+        {picks && picks.items.length>2 && <CoupangPicks items={picks.items.slice(2)} lang={lang} />}
         <h2>{t.faq}</h2>
         {a.faq.map((f) => (<div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>))}
         <h2>{t.related}</h2>
