@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CoupangBanner } from "@/components/AdFrames";
 import { CoupangPicks } from "@/components/CoupangPicks";
+import { ShoppingConnectPicks } from "@/components/ShoppingConnectPicks";
 import { getArticle } from "@/lib/articles";
 import { getArticlePicks } from "@/lib/coupang-picks";
 import { getExtraPicks } from "@/lib/article-extras";
@@ -72,6 +73,7 @@ export default async function LangArticle({ params }: { params: Promise<{ lang: 
         <h2>{t.checklist}</h2>
         <ul>{a.checklist.map((c) => <li key={c}>{c}</li>)}</ul>
         {picks && <CoupangPicks items={picks.items} />}
+        <ShoppingConnectPicks slug={slug} buttonLabel={t.shopButton} />
         <h2>{t.faq}</h2>
         {a.faq.map((f) => (<div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>))}
         <h2>{t.related}</h2>
