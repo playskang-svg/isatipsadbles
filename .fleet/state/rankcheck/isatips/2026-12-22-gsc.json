@@ -1,0 +1,429 @@
+{
+  "checkedAt": "2026-12-22T00:06:07.934Z",
+  "property": "sc-domain:isatips.adbles.com",
+  "sitemapTotal": 1714,
+  "sampled": 60,
+  "quotaHit": false,
+  "rows": [
+    {
+      "url": "https://isatips.adbles.com",
+      "group": "기타(소수)",
+      "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ALLOWED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/silicone-sealant-types-guide",
+      "group": "기타(소수)",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/styler-airdresser-relocation-installation",
+      "group": "기타(소수)",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/category/planning",
+      "group": "/category/*",
+      "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ALLOWED"
+    },
+    {
+      "url": "https://isatips.adbles.com/category/repair-install",
+      "group": "/category/*",
+      "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ALLOWED"
+    },
+    {
+      "url": "https://isatips.adbles.com/category/home-care",
+      "group": "/category/*",
+      "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ALLOWED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/moving-preparation-checklist",
+      "group": "/articles/moving-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/moving-morning-vs-afternoon-time-slot",
+      "group": "/articles/moving-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/moving-kitchen-items-packing",
+      "group": "/articles/moving-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/oneroom-moving-cost",
+      "group": "/articles/oneroom-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/oneroom-wallpaper-cost-guide",
+      "group": "/articles/oneroom-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/oneroom-boiler-breakdown-guide",
+      "group": "/articles/oneroom-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/move-in-report-address-change",
+      "group": "/articles/move-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/move-in-report-documents-head-of-household",
+      "group": "/articles/move-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/move-in-cleaning-time-and-timing",
+      "group": "/articles/move-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/air-conditioner-moving-installation-cost",
+      "group": "/articles/air-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/air-conditioner-self-removal-pump-down",
+      "group": "/articles/air-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/air-conditioner-refrigerant-recharge-cost",
+      "group": "/articles/air-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/no-drill-wall-mounted-tv-installation",
+      "group": "/articles/no-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/no-drill-doorlock-rental-home",
+      "group": "/articles/no-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/no-drill-picture-frame-hanging",
+      "group": "/articles/no-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/curtain-blind-installation-cost",
+      "group": "/articles/curtain-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/curtain-rail-installation-guide",
+      "group": "/articles/curtain-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/curtain-size-measurement-guide",
+      "group": "/articles/curtain-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/studio-moving-service-comparison",
+      "group": "/articles/studio-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/studio-move-in-cleaning-cost",
+      "group": "/articles/studio-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/studio-move-out-cleaning-checklist",
+      "group": "/articles/studio-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/rental-deposit-moving-out-checklist",
+      "group": "/articles/rental-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/rental-repair-duty-landlord-tenant",
+      "group": "/articles/rental-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/rental-home-leak-repair-responsibility",
+      "group": "/articles/rental-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/gyeonggi-moving-regional-guide",
+      "group": "/articles/gyeonggi-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/gyeonggi-029-apartment-move",
+      "group": "/articles/gyeonggi-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/gyeonggi-058-repair",
+      "group": "/articles/gyeonggi-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/hanam-moving-regional-guide",
+      "group": "/articles/hanam-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/hanam-deokpung-2-moving-guide",
+      "group": "/articles/hanam-*",
+      "state": "크롤링됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ALLOWED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/hanam-gambuk-moving-guide",
+      "group": "/articles/hanam-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/suwon-city-moving-guide",
+      "group": "/articles/suwon-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/suwon-gwonseon-seryu-2-dong-moving",
+      "group": "/articles/suwon-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/suwon-paldal-hwaseo-2-dong-moving",
+      "group": "/articles/suwon-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/incheon-moving-regional-guide",
+      "group": "/articles/incheon-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/incheon-yeongjong-unseo1dong-moving",
+      "group": "/articles/incheon-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/incheon-bupyeong-bupyeong5dong-moving",
+      "group": "/articles/incheon-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/cheonan-moving-regional-guide",
+      "group": "/articles/cheonan-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/cheonan-dongnam-jungang-dong-moving",
+      "group": "/articles/cheonan-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/cheonan-seobuk-jiksan-eup-moving",
+      "group": "/articles/cheonan-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/interior-door-hole-repair-guide",
+      "group": "/articles/interior-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/interior-door-replacement-cost-guide",
+      "group": "/articles/interior-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/interior-film-cost-guide",
+      "group": "/articles/interior-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/fire-door-repair-replacement-guide",
+      "group": "/articles/fire-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/fire-door-propped-open-fine",
+      "group": "/articles/fire-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/fire-extinguisher-disposal",
+      "group": "/articles/fire-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/door-handle-hinge-sagging-repair",
+      "group": "/articles/door-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/door-closer-replacement-size-guide",
+      "group": "/articles/door-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/door-stopper-position-replacement",
+      "group": "/articles/door-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/entrance-steel-gate-repair-cost",
+      "group": "/articles/entrance-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/entrance-door-lock-replacement-guide",
+      "group": "/articles/entrance-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/entrance-door-screen-guide",
+      "group": "/articles/entrance-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/kitchen-sink-faucet-replacement-guide",
+      "group": "/articles/kitchen-*",
+      "state": "발견됨 - 현재 색인이 생성되지 않음",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/kitchen-countertop-repair-coating",
+      "group": "/articles/kitchen-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://isatips.adbles.com/articles/kitchen-faucet-head-aerator",
+      "group": "/articles/kitchen-*",
+      "state": "Google에는 아직 알려지지 않은 URL입니다.",
+      "verdict": "NEUTRAL",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED"
+    }
+  ]
+}
