@@ -1,0 +1,51 @@
+{
+  "site": "isatips",
+  "label": "이사팁스",
+  "domain": "isatips.adbles.com",
+  "repo": "playskang-svg/isatipsadbles",
+  "type": "publish",
+  "createdAt": "2026-12-22T22:52:18.540Z",
+  "updatedAt": "2026-12-22T22:52:18.540Z",
+  "createdBy": "actions/51189153058",
+  "titles": [
+    {
+      "keyword": "LOCPRO도어락",
+      "volume": 1470,
+      "grade": "1위가능",
+      "title": "LOCPRO도어락, 셀프 교체 vs 기사 방문 비용·소요시간 비교",
+      "hook": "자가 교체와 전문 기사 출장비 실익 비교",
+      "intent": "혼자 할 수 있는지 기사를 불러야 하는지 망설이는 독자 타깃",
+      "alternatives": [
+        "LOCPRO도어락, 무타공 설치와 타공 규격 차이로 추가금 막는 법",
+        "LOCPRO도어락, 당일 교체 전 문 두께·백셋 규격 확인 3단계",
+        "LOCPRO도어락, 건전지 방전 시 9V 비상 전원과 고장 판정 기준"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-12-22T22:52:18.509Z",
+      "site": "isatips",
+      "domain": "isatips.adbles.com",
+      "keyword": "LOCPRO도어락",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "정부24 (전입신고·확정일자)",
+          "url": "https://www.gov.kr"
+        },
+        {
+          "name": "대법원 인터넷등기소",
+          "url": "http://www.iros.go.kr"
+        },
+        {
+          "name": "국가법령정보센터 (주택임대차보호법)",
+          "url": "https://www.law.go.kr/법령/주택임대차보호법"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    }
+  ]
+}
