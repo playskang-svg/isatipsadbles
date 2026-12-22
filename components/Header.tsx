@@ -13,6 +13,19 @@ const T:Record<string,Record<string,string>>={
 };
 const CITY:Record<string,Record<string,string>>={en:{"인천 집수리":"Incheon home repair","천안 집수리":"Cheonan home repair","용인 집수리":"Yongin home repair","평택 집수리":"Pyeongtaek home repair"},zh:{"인천 집수리":"仁川家居维修","천안 집수리":"天安家居维修","용인 집수리":"龙仁家居维修","평택 집수리":"平泽家居维修"},vi:{"인천 집수리":"Sửa nhà Incheon","천안 집수리":"Sửa nhà Cheonan","용인 집수리":"Sửa nhà Yongin","평택 집수리":"Sửa nhà Pyeongtaek"}};
 const CAT:Record<string,string>={"/category/planning":"catPlanning","/category/quotes":"catQuotes","/category/repair-install":"catRepair","/category/admin":"catAdmin","/category/home-care":"catHome","/category/regional":"catRegional"};
+const HEADER_CSS=`
+.header-inner{width:min(1400px,calc(100% - 32px));gap:14px}
+.brand{font-size:18px;flex:none}
+.main-nav{gap:15px;font-size:13px;flex:none}
+.main-nav a{white-space:nowrap}
+.nav-group{flex:none}
+.lang-switcher{margin:0!important;font-size:12.5px;flex-wrap:nowrap!important;flex:none}
+.lang-switcher a{padding:6px 5px!important}
+.header-cta{padding:9px 14px;font-size:13px;flex:none}
+@media(max-width:1500px){html[lang="vi"] .main-nav{display:none}html[lang="vi"] .mobile-menu{display:block;margin-left:auto}}
+@media(max-width:1260px){.main-nav{display:none}.mobile-menu{display:block;margin-left:auto}}
+@media(max-width:700px){.header-inner{gap:12px}.brand{font-size:16px}}
+`;
 export function Header(){
  const pathname=usePathname()||"/"; const seg=pathname.split("/")[1];
  const lang:Lang|null=isLang(seg)?seg:null;
@@ -21,7 +34,7 @@ export function Header(){
  const href=(h:string)=>lang?`/${lang}${h}`:h;
  const mobileMenuRef=useRef<HTMLDetailsElement>(null);
  const closeMobileMenu=()=>mobileMenuRef.current?.removeAttribute("open");
- return (<header className="site-header"><div className="container header-inner">
+ return (<header className="site-header"><style>{HEADER_CSS}</style><div className="container header-inner">
   <Link href={lang?`/${lang}`:"/"} className="brand" aria-label={`${name} ${t?t.home:"홈"}`}><span className="brand-mark" aria-hidden="true">+</span><span>{name}</span></Link>
   <nav className="main-nav" aria-label={t?t.menu:"주요 메뉴"}>
    {navItems.map((item)=>item.children?(
