@@ -5,8 +5,8 @@
   "repo": "playskang-svg/isatipsadbles",
   "type": "publish",
   "createdAt": "2026-12-22T22:52:18.540Z",
-  "updatedAt": "2026-12-22T22:52:18.540Z",
-  "createdBy": "actions/51189153058",
+  "updatedAt": "2026-12-23T22:40:35.185Z",
+  "createdBy": "actions/51453640042",
   "titles": [
     {
       "keyword": "LOCPRO도어락",
@@ -20,6 +20,19 @@
         "LOCPRO도어락, 당일 교체 전 문 두께·백셋 규격 확인 3단계",
         "LOCPRO도어락, 건전지 방전 시 9V 비상 전원과 고장 판정 기준"
       ]
+    },
+    {
+      "keyword": "중문가격",
+      "volume": 1500,
+      "grade": "1위가능",
+      "title": "중문가격, 미세방충망 바람 안 통한다는 오해와 실측 통기성",
+      "hook": "미세망 설치 후 답답할까 걱정하는 마음 해소",
+      "intent": "소재별(알루미늄 vs 모노필라멘트) 장단점 실측 비교",
+      "alternatives": [
+        "중문가격, 24평 아파트 창문 개수별 시공 견적과 교체 시간",
+        "중문가격, 틀 통째 교체 vs 망만 갈기 비용·수명 비교",
+        "중문가격, 가스켓 헐거움과 틈새 벌레 유입 막는 점검법"
+      ]
     }
   ],
   "links": [
@@ -28,6 +41,54 @@
       "site": "isatips",
       "domain": "isatips.adbles.com",
       "keyword": "LOCPRO도어락",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "정부24 (전입신고·확정일자)",
+          "url": "https://www.gov.kr"
+        },
+        {
+          "name": "대법원 인터넷등기소",
+          "url": "http://www.iros.go.kr"
+        },
+        {
+          "name": "국가법령정보센터 (주택임대차보호법)",
+          "url": "https://www.law.go.kr/법령/주택임대차보호법"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-23T22:40:35.126Z",
+      "site": "isatips",
+      "domain": "isatips.adbles.com",
+      "keyword": "LOCPRO도어락",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "정부24 (전입신고·확정일자)",
+          "url": "https://www.gov.kr"
+        },
+        {
+          "name": "대법원 인터넷등기소",
+          "url": "http://www.iros.go.kr"
+        },
+        {
+          "name": "국가법령정보센터 (주택임대차보호법)",
+          "url": "https://www.law.go.kr/법령/주택임대차보호법"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-23T22:40:35.157Z",
+      "site": "isatips",
+      "domain": "isatips.adbles.com",
+      "keyword": "중문가격",
       "slug": null,
       "internal": [],
       "external": [
