@@ -5,8 +5,8 @@
   "repo": "playskang-svg/isatipsadbles",
   "type": "publish",
   "createdAt": "2026-12-22T22:52:18.540Z",
-  "updatedAt": "2026-12-23T22:40:35.185Z",
-  "createdBy": "actions/51453640042",
+  "updatedAt": "2026-12-24T22:36:23.326Z",
+  "createdBy": "actions/51678124553",
   "titles": [
     {
       "keyword": "LOCPRO도어락",
@@ -86,6 +86,54 @@
     },
     {
       "collected_at": "2026-12-23T22:40:35.157Z",
+      "site": "isatips",
+      "domain": "isatips.adbles.com",
+      "keyword": "중문가격",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "정부24 (전입신고·확정일자)",
+          "url": "https://www.gov.kr"
+        },
+        {
+          "name": "대법원 인터넷등기소",
+          "url": "http://www.iros.go.kr"
+        },
+        {
+          "name": "국가법령정보센터 (주택임대차보호법)",
+          "url": "https://www.law.go.kr/법령/주택임대차보호법"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-24T22:36:23.268Z",
+      "site": "isatips",
+      "domain": "isatips.adbles.com",
+      "keyword": "LOCPRO도어락",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "정부24 (전입신고·확정일자)",
+          "url": "https://www.gov.kr"
+        },
+        {
+          "name": "대법원 인터넷등기소",
+          "url": "http://www.iros.go.kr"
+        },
+        {
+          "name": "국가법령정보센터 (주택임대차보호법)",
+          "url": "https://www.law.go.kr/법령/주택임대차보호법"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-24T22:36:23.298Z",
       "site": "isatips",
       "domain": "isatips.adbles.com",
       "keyword": "중문가격",
