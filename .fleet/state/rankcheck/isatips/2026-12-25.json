@@ -1,7 +1,7 @@
 {
   "site": "isatips",
   "domain": "isatips.adbles.com",
-  "checkedAt": "2026-11-29T23:39:20.094Z",
+  "checkedAt": "2026-12-25T22:25:49.923Z",
   "engine": "naver",
   "results": [
     {
@@ -50,7 +50,7 @@
     },
     {
       "keyword": "천안 쌍용동 이사",
-      "hit": false
+      "error": "HTTP 403"
     },
     {
       "keyword": "천안 백석동 이사",
@@ -58,7 +58,7 @@
     },
     {
       "keyword": "천안 성환읍 이사",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안 병천면 이사",
@@ -78,7 +78,7 @@
     },
     {
       "keyword": "무타공 벽걸이TV 설치",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "손없는날 이사 뜻",
