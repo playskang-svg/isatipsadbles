@@ -4,8 +4,8 @@
   "domain": "isatips.adbles.com",
   "repo": "playskang-svg/isatipsadbles",
   "type": "linkfix",
-  "createdAt": "2026-12-25T01:25:00.440Z",
-  "createdBy": "actions/51698135690",
+  "createdAt": "2026-12-26T01:04:54.854Z",
+  "createdBy": "actions/51873101142",
   "fixable": 1,
-  "instructions": "# 링크·구조 결함 수정 — 이사팁스\n\n너는 GitHub Actions 안에서 무인으로 돌고 있다. 사람에게 물어볼 수 없다.\n\n## 규칙 — 이걸 어기면 사이트가 더 망가진다\n\n1. **아래 목록에 있는 결함만 고친다.** 다른 게 눈에 띄어도 손대지 않는다.\n2. **URL을 지어내지 않는다.** 대체 주소를 모르면 링크를 걷어내고 텍스트만 남긴다.\n3. 소스에서 고친다. 빌드 산출물(`dist/`, `build/`)은 건드리지 않는다 — 다음 빌드에 덮어써진다.\n4. 결함이 있는 URL 문자열을 `Grep` 으로 찾아 그 정의부를 고친다. 라우팅·메뉴 정의 파일이 대개 원인이다.\n5. 커밋하지 않는다. 배포하지 않는다.\n\n## 이 저장소\n\n- 먼저 읽을 문서: `CLAUDE.md`\n- 먼저 읽을 문서: `AGENTS.md`\n- 사이트: https://isatips.adbles.com\n\n## 고칠 것 (1건)\n\n### empty-href — 1건\n\n> `href=\"#\"` 또는 빈 href다. 실제 목적지를 찾아 넣는다. 목적지가 없으면 `<a>` 를 걷어내고 텍스트만 남긴다.\n\n- https://isatips.adbles.com/tools/moving-cost → `#`  (링크 텍스트: \"무료 견적 비교 →\")\n\n---\n\n## 고치지 말 것 (6건 — 참고용)\n\n아래는 판단이 필요해 사람에게 남긴다. **건드리지 않는다.**\n\n- dead-internal-link: 3건\n- orphan-page: 1건\n- external-unreachable: 2건\n\n---\n\n작업이 끝나면 `git diff --stat` 으로 무엇을 바꿨는지 출력하고 끝낸다."
+  "instructions": "# 링크·구조 결함 수정 — 이사팁스\n\n너는 GitHub Actions 안에서 무인으로 돌고 있다. 사람에게 물어볼 수 없다.\n\n## 규칙 — 이걸 어기면 사이트가 더 망가진다\n\n1. **아래 목록에 있는 결함만 고친다.** 다른 게 눈에 띄어도 손대지 않는다.\n2. **URL을 지어내지 않는다.** 대체 주소를 모르면 링크를 걷어내고 텍스트만 남긴다.\n3. 소스에서 고친다. 빌드 산출물(`dist/`, `build/`)은 건드리지 않는다 — 다음 빌드에 덮어써진다.\n4. 결함이 있는 URL 문자열을 `Grep` 으로 찾아 그 정의부를 고친다. 라우팅·메뉴 정의 파일이 대개 원인이다.\n5. 커밋하지 않는다. 배포하지 않는다.\n\n## 이 저장소\n\n- 먼저 읽을 문서: `CLAUDE.md`\n- 먼저 읽을 문서: `AGENTS.md`\n- 사이트: https://isatips.adbles.com\n\n## 고칠 것 (1건)\n\n### empty-href — 1건\n\n> `href=\"#\"` 또는 빈 href다. 실제 목적지를 찾아 넣는다. 목적지가 없으면 `<a>` 를 걷어내고 텍스트만 남긴다.\n\n- https://isatips.adbles.com/tools/moving-cost → `#`  (링크 텍스트: \"무료 견적 비교 →\")\n\n---\n\n## 고치지 말 것 (15건 — 참고용)\n\n아래는 판단이 필요해 사람에게 남긴다. **건드리지 않는다.**\n\n- dead-internal-link: 3건\n- orphan-page: 1건\n- external-unreachable: 11건\n\n---\n\n작업이 끝나면 `git diff --stat` 으로 무엇을 바꿨는지 출력하고 끝낸다."
 }
