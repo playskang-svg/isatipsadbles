@@ -1,7 +1,7 @@
 {
   "site": "isatips",
   "domain": "isatips.adbles.com",
-  "checkedAt": "2026-10-16T20:26:54.704Z",
+  "checkedAt": "2026-12-26T21:19:43.541Z",
   "engine": "naver",
   "results": [
     {
@@ -26,7 +26,7 @@
     },
     {
       "keyword": "이사 에어컨 이전설치 비용",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "용달이사 사다리차",
@@ -34,7 +34,7 @@
     },
     {
       "keyword": "입주청소 비용",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "벽걸이TV 이전설치",
@@ -50,7 +50,7 @@
     },
     {
       "keyword": "천안 쌍용동 이사",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안 백석동 이사",
