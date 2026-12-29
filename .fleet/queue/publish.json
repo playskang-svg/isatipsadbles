@@ -5,8 +5,8 @@
   "repo": "playskang-svg/isatipsadbles",
   "type": "publish",
   "createdAt": "2026-12-26T21:29:01.426Z",
-  "updatedAt": "2026-12-27T21:59:53.295Z",
-  "createdBy": "actions/52176629312",
+  "updatedAt": "2026-12-29T01:36:27.807Z",
+  "createdBy": "actions/52425046489",
   "titles": [
     {
       "keyword": "LOCPRO도어락",
@@ -150,6 +150,30 @@
       "site": "isatips",
       "domain": "isatips.adbles.com",
       "keyword": "중문가격",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "정부24 (전입신고·확정일자)",
+          "url": "https://www.gov.kr"
+        },
+        {
+          "name": "대법원 인터넷등기소",
+          "url": "http://www.iros.go.kr"
+        },
+        {
+          "name": "국가법령정보센터 (주택임대차보호법)",
+          "url": "https://www.law.go.kr/법령/주택임대차보호법"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-29T01:36:27.775Z",
+      "site": "isatips",
+      "domain": "isatips.adbles.com",
+      "keyword": "LOCPRO도어락",
       "slug": null,
       "internal": [],
       "external": [
