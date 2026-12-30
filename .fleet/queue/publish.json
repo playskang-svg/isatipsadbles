@@ -1,0 +1,88 @@
+{
+  "site": "isatips",
+  "label": "이사팁스",
+  "domain": "isatips.adbles.com",
+  "repo": "playskang-svg/isatipsadbles",
+  "type": "publish",
+  "createdAt": "2026-12-30T23:23:08.774Z",
+  "updatedAt": "2026-12-30T23:23:08.774Z",
+  "createdBy": "actions/52859816906",
+  "titles": [
+    {
+      "keyword": "LOCPRO도어락",
+      "volume": 1440,
+      "grade": "1위가능",
+      "title": "LOCPRO도어락, 셀프 교체 vs 기사 방문 비용·소요시간 비교",
+      "hook": "자가 교체와 전문 기사 출장비 실익 비교",
+      "intent": "혼자 할 수 있는지 기사를 불러야 하는지 망설이는 독자 타깃",
+      "alternatives": [
+        "LOCPRO도어락, 무타공 설치와 타공 규격 차이로 추가금 막는 법",
+        "LOCPRO도어락, 당일 교체 전 문 두께·백셋 규격 확인 3단계",
+        "LOCPRO도어락, 건전지 방전 시 9V 비상 전원과 고장 판정 기준"
+      ]
+    },
+    {
+      "keyword": "현관문방풍커튼",
+      "volume": 1450,
+      "grade": "상위가능",
+      "title": "현관문방풍커튼, 자가 수리 vs 전문 기사 비용·소요시간 비교",
+      "hook": "직접 할지 업체를 부를지 분기점 제시",
+      "intent": "난이도와 예상 비용에 따른 합리적 선택",
+      "alternatives": [
+        "현관문방풍커튼, 초보자가 흔히 저지르는 실수 3가지와 예방법",
+        "현관문방풍커튼, 아파트 관리사무소 무료 지원 범위와 출장비 기준",
+        "현관문방풍커튼, 규격 안 맞아 헛걸음하지 않는 사전 측정법"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "collected_at": "2026-12-30T23:23:08.690Z",
+      "site": "isatips",
+      "domain": "isatips.adbles.com",
+      "keyword": "LOCPRO도어락",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "정부24 (전입신고·확정일자)",
+          "url": "https://www.gov.kr"
+        },
+        {
+          "name": "대법원 인터넷등기소",
+          "url": "http://www.iros.go.kr"
+        },
+        {
+          "name": "국가법령정보센터 (주택임대차보호법)",
+          "url": "https://www.law.go.kr/법령/주택임대차보호법"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    },
+    {
+      "collected_at": "2026-12-30T23:23:08.736Z",
+      "site": "isatips",
+      "domain": "isatips.adbles.com",
+      "keyword": "현관문방풍커튼",
+      "slug": null,
+      "internal": [],
+      "external": [
+        {
+          "name": "정부24 (전입신고·확정일자)",
+          "url": "https://www.gov.kr"
+        },
+        {
+          "name": "대법원 인터넷등기소",
+          "url": "http://www.iros.go.kr"
+        },
+        {
+          "name": "국가법령정보센터 (주택임대차보호법)",
+          "url": "https://www.law.go.kr/법령/주택임대차보호법"
+        }
+      ],
+      "affiliate": [],
+      "coupang": []
+    }
+  ]
+}
