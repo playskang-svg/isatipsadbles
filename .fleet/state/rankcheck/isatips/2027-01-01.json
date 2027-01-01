@@ -1,7 +1,7 @@
 {
   "site": "isatips",
   "domain": "isatips.adbles.com",
-  "checkedAt": "2026-12-24T22:27:10.791Z",
+  "checkedAt": "2027-01-01T23:12:00.876Z",
   "engine": "naver",
   "results": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "keyword": "천안 서북구 원룸 이사",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안 청룡동 이사",
@@ -34,7 +34,7 @@
     },
     {
       "keyword": "입주청소 비용",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "벽걸이TV 이전설치",
@@ -46,7 +46,7 @@
     },
     {
       "keyword": "천안 신방동 이사",
-      "error": "HTTP 403"
+      "hit": false
     },
     {
       "keyword": "천안 쌍용동 이사",
